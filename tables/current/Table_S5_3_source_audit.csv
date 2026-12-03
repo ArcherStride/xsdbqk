@@ -1,0 +1,25 @@
+section,item,n_events,share_pct,note
+B_source_category,China MFA websites (incl. old domain),410.0,57.58,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Other Chinese official / quasi-official,68.0,9.55,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,China Daily,50.0,7.02,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Foreign / international media,43.0,6.04,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Foreign government / IGO,37.0,5.2,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Academic / other,36.0,5.06,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,gov.cn (State Council),32.0,4.49,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Xinhua,29.0,4.07,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Other / unclassified,4.0,0.56,source category recorded in the event-level source audit (Table S5-3b)
+B_source_category,Unverified (no record),3.0,0.42,source category recorded in the event-level source audit (Table S5-3b)
+C_definitions,NARROW: MFA+ChinaDaily+gov.cn+Xinhua,521.0,73.17,"521 = 410+50+32+29, matching the event-level ledger (Table S5-3b)"
+C_definitions,BROAD: Chinese official/quasi-official (14 categories OR Chinese-domain URL),605.0,84.97,category flag 579 + Chinese-domain-URL matches; 605/712 = 85.0% under this definition
+C_definitions,MFA websites only,410.0,57.58,mfa.gov.cn + fmprc.gov.cn
+C_definitions,All 712 events,712.0,100.0,denominator
+D_hitrate_by_source,CN_official_source | GDELT,172.0,67.44,"116/172 hits (fair coverage, W_strict)"
+D_hitrate_by_source,CN_official_source | ICEWS,152.0,62.5,"95/152 hits (fair coverage, W_strict)"
+D_hitrate_by_source,CN_official_source | Phoenix,114.0,64.04,"73/114 hits (fair coverage, W_strict)"
+D_hitrate_by_source,CN_official_source | Tsinghua,87.0,60.92,"53/87 hits (fair coverage, W_strict)"
+D_hitrate_by_source,non_CN_source | GDELT,106.0,69.81,"74/106 hits (fair coverage, W_strict)"
+D_hitrate_by_source,non_CN_source | ICEWS,84.0,72.62,"61/84 hits (fair coverage, W_strict)"
+D_hitrate_by_source,non_CN_source | Phoenix,52.0,67.31,"35/52 hits (fair coverage, W_strict)"
+D_hitrate_by_source,non_CN_source | Tsinghua,55.0,65.45,"36/55 hits (fair coverage, W_strict)"
+E_data_quality,verification domain vs source URL mismatch,71.0,9.97,Both domain fields present and different: 71; blank verification_domain: 4; mismatch alone does not prove substantive source error
+"# Notes: Sections: B source categories; C calibre definitions (narrow 521/712 = 73.2%, broad 605/712 = 85.0%, MFA only 410/712 = 57.6%); D fair-coverage strict-window hit rates by source stratum; E data quality. An event counts as Chinese official/quasi-official if its category is one of the 14 Chinese official media/government categories or its recorded source URL is hosted on a Chinese official/government domain; the union yields 605/712. The narrow calibre counts MFA 410 + China Daily 50 + gov.cn 32 + Xinhua 29 = 521. The event-level ledger (Table S5-3b) records 32 gov.cn events and 521 cn_primary_source_narrow = Yes; a previously quoted 522 (equivalent to gov.cn 33) is not reproduced from the event-level ledger. Current domain-mismatch rule = both fields nonblank and different, n=71/712. Blank verification_domain fields=4 and are not included in that numerator. The legacy summary count of 65 is superseded by this explicit current rule. Domain mismatches are audit flags, not proof of substantive source error.",,,,

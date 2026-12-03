@@ -1,0 +1,6 @@
+Database,Fair_hits,Fair_N,Fair_pct,Common_hits,Common_N,Common_pct,RelaxedW2m_hits,RelaxedW2m_N,RelaxedW2m_pct
+GDELT,190,278,68.3,108,166,65.1,174,278,62.6
+ICEWS,156,236,66.1,108,166,65.1,136,236,57.6
+Phoenix,108,166,65.1,108,166,65.1,96,166,57.8
+Tsinghua,89,142,62.7,60,93,64.5,93,142,65.5
+"# Notes: Entries are hits / scored events (percent). A hit means that the event-month index moves in the recorded event direction relative to the mean over t = −3 to −1. Fair-coverage denominators are 278 (GDELT), 236 (ICEWS), 166 (Phoenix), and 142 (Tsinghua); common-window denominators are 166/166/166/93. A zero change is a miss in the main rule. Table S14 reports drop-tie and half-credit alternatives, and Table S9-3 reports the alternative t = −12 to −7 baseline. Name-collision handling and the 108/166 decomposition are documented in Tables S9–1R and S14. Figure 2A displays the conservative and half-credit rules; drop-tie rates are reported only in the text and Table S14, because they condition on the index having moved and are not comparable across instruments with different tie rates. Fair coverage scores each database within its true coverage; common window = 2002-01 to 2019-03; relaxed window = W_2m. The CSV stores the same hits, denominators and percentages in separate columns.",,,,,,,,,

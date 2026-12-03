@@ -1,0 +1,46 @@
+Section,Model,Outcome,Comparison,Chi2,Df,P_value,Diff,SE,Z,N,N_countries,Note
+A_joint_Wald_trade,A_3db_25c,Trade_Total,GDELT=ICEWS=Phoenix,3.52537170400413,2,0.171583396774615,,,,4765,25,window=fair_2019-03
+A_joint_Wald_trade,B_4db_11c,Trade_Total,GDELT=ICEWS=Phoenix=Tsinghua,4.92065292191882,3,0.177700388777039,,,,2235,11,window=fair_2019-03
+A_joint_Wald_trade,A_3db_25c,Trade_Exports,GDELT=ICEWS=Phoenix,2.634210007222,2,0.267909778212478,,,,4765,25,window=fair_2019-03
+A_joint_Wald_trade,B_4db_11c,Trade_Exports,GDELT=ICEWS=Phoenix=Tsinghua,5.18426354543376,3,0.158791128473236,,,,2235,11,window=fair_2019-03
+A_joint_Wald_trade,A_3db_25c,Trade_Imports,GDELT=ICEWS=Phoenix,2.41903944340521,2,0.298340531509219,,,,4765,25,window=fair_2019-03
+A_joint_Wald_trade,B_4db_11c,Trade_Imports,GDELT=ICEWS=Phoenix=Tsinghua,4.28581015649278,3,0.232209854925302,,,,2235,11,window=fair_2019-03
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Total,GDELT - ICEWS,,,0.301809539192246,0.00441989770619122,0.00428052104989721,1.03256067536389,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Total,GDELT - Phoenix,,,0.0607317774149343,0.00599984730227806,0.00319916237335878,1.87544319483192,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Total,ICEWS - Phoenix,,,0.679333816116614,0.00157994959608684,0.00382209774498632,0.413372368134583,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,GDELT - ICEWS,,,0.210099189939628,0.00953793237232784,0.00761029891516043,1.25329273904437,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,GDELT - Phoenix,,,0.0328856775269799,0.0104860749216582,0.00491501834100489,2.13347625464086,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,GDELT - Tsinghua,,,0.802932972686944,0.00221871158705067,0.00889073947061143,0.249553098972777,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,ICEWS - Phoenix,,,0.863210102501003,0.000948142549330395,0.00550320069378134,0.172289291648368,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,ICEWS - Tsinghua,,,0.566625532054274,-0.00731922078527717,0.0127728783646399,-0.573028300773577,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Total,Phoenix - Tsinghua,,,0.360302459469322,-0.00826736333460756,0.00903745473020324,-0.914788906989262,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Exports,GDELT - ICEWS,,,0.565419976572653,0.00231485108089029,0.00402716047902239,0.574809743229361,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Exports,GDELT - Phoenix,,,0.107836186353781,0.00539496697215216,0.00335508856171512,1.60799539949975,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Exports,ICEWS - Phoenix,,,0.419571376635224,0.00308011589126187,0.00381596768274654,0.807165088212949,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,GDELT - ICEWS,,,0.203031006527863,0.00806522546139325,0.00633578706758229,1.27296346536957,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,GDELT - Phoenix,,,0.0695841248372454,0.00849977307105525,0.00468408142594533,1.81460830803979,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,GDELT - Tsinghua,,,0.836491611640602,-0.00169732383217134,0.00822413854625047,-0.206383175894475,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,ICEWS - Phoenix,,,0.918919323478679,0.000434547609662001,0.00426884648499601,0.10179508942037,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,ICEWS - Tsinghua,,,0.313594555753257,-0.00976254929356458,0.00968787299877865,-1.00770822396158,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Exports,Phoenix - Tsinghua,,,0.159209532060721,-0.0101970969032266,0.00724361926802728,-1.40773507357513,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Imports,GDELT - ICEWS,,,0.20807742359205,0.0083828173242849,0.00665900352096302,1.25886963385666,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Imports,GDELT - Phoenix,,,0.149784362078884,0.00757145658538189,0.0052568842804648,1.4402935620094,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|A_3db_25c,Trade_Imports,ICEWS - Phoenix,,,0.890946661119438,-0.000811360738903005,0.00591774340512759,-0.1371064413168,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,GDELT - ICEWS,,,0.239696731361848,0.0133296551596418,0.0113371976755041,1.17574514806624,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,GDELT - Phoenix,,,0.0603714781296212,0.0147212928610746,0.00783851851500135,1.87807081566511,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,GDELT - Tsinghua,,,0.282632785232714,0.0126098629413029,0.0117363958923478,1.07442378878209,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,ICEWS - Phoenix,,,0.868288812011341,0.00139163770143285,0.00839183007473412,0.165832445252049,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,ICEWS - Tsinghua,,,0.965497210418997,-0.000719792218338853,0.0166401631703048,-0.0432563197230757,,,Wald z test of the coefficient difference
+B_pairwise_trade,fair_2019-03|B_4db_11c,Trade_Imports,Phoenix - Tsinghua,,,0.874500996166664,-0.0021114299197717,0.0133682261231282,-0.157943911205896,,,Wald z test of the coefficient difference
+C_joint_Wald_opinion,horse_3db,public opinion,GDELT=ICEWS=Phoenix,0.0647693795748291,2,0.96813407914166,,,,170,17,same-equation horse race; country+year FE
+C_joint_Wald_opinion,horse_4db_exploratory,public opinion,all four equal,3.76139886144413,3,0.288408130253241,,,,113,10,same-equation horse race; country+year FE
+D_pairwise_opinion,horse_3db,opinion,gdelt_mean - icews_mean,,,0.799129024970112,0.034359717486067,0.135022257735246,0.25447447007915,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_3db,opinion,gdelt_mean - phoenix_mean,,,0.824878986522489,0.0216258057649456,0.0977330927744694,0.221274137050484,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_3db,opinion,icews_mean - phoenix_mean,,,0.852017624641446,-0.0127339117211214,0.068261984331073,-0.186544704873528,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,gdelt_mean - icews_mean,,,0.191066748785433,-0.329945985062432,0.252362276228859,-1.30742989797419,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,gdelt_mean - phoenix_mean,,,0.106227074554256,-0.263738360884119,0.163266438465163,-1.61538625674373,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,gdelt_mean - tsinghua_mean,,,0.0669719477810296,-0.251533424054207,0.137310229348933,-1.83186223813675,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,icews_mean - phoenix_mean,,,0.634806653212658,0.0662076241783138,0.139392574481944,0.474972389486142,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,icews_mean - tsinghua_mean,,,0.605219140607025,0.0784125610082256,0.151694868499232,0.51690977937479,,,Wald z test of the coefficient difference
+D_pairwise_opinion,horse_4db_exploratory,opinion,phoenix_mean - tsinghua_mean,,,0.884032640840258,0.0122049368299118,0.0836762263944542,0.145859073189763,,,Wald z test of the coefficient difference
+# Notes: Current inference uses fair/common-window trade models and the opinion models only. The former full_2019-12 block (6 joint + 27 pairwise rows) was removed because it incorporated forward-filled Phoenix months and re-estimated AR(1) residuals; it is retained only in the legacy archive. Trade models use PPML with country+year-month fixed effects and two-way clustering; opinion models use country+year fixed effects and country clustering. Pairwise p-values are nominal unless explicitly labelled as adjusted.,,,,,,,,,,,,

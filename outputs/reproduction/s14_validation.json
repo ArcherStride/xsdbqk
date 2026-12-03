@@ -1,0 +1,13 @@
+{
+  "rows": 54,
+  "bootstrap_seed_grid": "0..39 (published seed not archived)",
+  "bootstrap_reps_per_seed": 2000,
+  "value_mismatches": 0,
+  "ci_outside_seed_band": 0,
+  "full_horizon_months": {
+    "GDELT": 0,
+    "ICEWS": 60,
+    "Phoenix": 9,
+    "Tsinghua": 0
+  }
+}

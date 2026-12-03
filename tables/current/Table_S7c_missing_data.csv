@@ -1,0 +1,97 @@
+row_type,calibre,database,partner,index_type,n_missing,first_missing,last_missing,n_source_rows,source
+database_total,full,GDELT,ALL,ALL,0,,,21600,Archived analysis input; see execution manifest for source hash
+database_total,full,ICEWS,ALL,ALL,22,2002-01,2002-04,21600,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Belgium,Aggregated,2,2002-01,2002-02,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Belgium,CHN->Partner,2,2002-01,2002-02,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Belgium,Partner->CHN,2,2002-01,2002-02,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Canada,Partner->CHN,1,2002-01,2002-01,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Iran,Aggregated,1,2002-01,2002-01,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Iran,CHN->Partner,1,2002-01,2002-01,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Iran,Partner->CHN,2,2002-01,2002-02,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Italy,CHN->Partner,4,2002-01,2002-04,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Mexico,CHN->Partner,1,2002-01,2002-01,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Netherlands,CHN->Partner,3,2002-01,2002-03,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,Spain,Partner->CHN,1,2002-01,2002-01,288,Archived analysis input; see execution manifest for source hash
+series_detail,full,ICEWS,United Arab Emirates,Partner->CHN,2,2002-01,2002-02,288,Archived analysis input; see execution manifest for source hash
+database_total,full,PHOENIX,ALL,ALL,101,2002-01,2003-11,16200,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Australia,Aggregated,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Australia,CHN->Partner,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Australia,Partner->CHN,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Belgium,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Brazil,Aggregated,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Brazil,CHN->Partner,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Brazil,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Canada,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,France,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Germany,Aggregated,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Germany,CHN->Partner,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Germany,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Indonesia,Partner->CHN,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Iran,Aggregated,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Iran,CHN->Partner,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Iran,Partner->CHN,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Italy,Aggregated,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Italy,CHN->Partner,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Italy,Partner->CHN,5,2002-01,2002-05,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Mexico,Partner->CHN,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Netherlands,Aggregated,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Netherlands,CHN->Partner,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Netherlands,Partner->CHN,14,2002-01,2003-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Philippines,CHN->Partner,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Singapore,Aggregated,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Singapore,CHN->Partner,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Singapore,Partner->CHN,1,2002-01,2002-01,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Spain,Aggregated,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Spain,CHN->Partner,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,Spain,Partner->CHN,3,2002-01,2002-03,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,United Arab Emirates,Aggregated,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,United Arab Emirates,CHN->Partner,2,2002-01,2002-02,216,Archived analysis input; see execution manifest for source hash
+series_detail,full,PHOENIX,United Arab Emirates,Partner->CHN,23,2002-01,2003-11,216,Archived analysis input; see execution manifest for source hash
+database_total,fair,GDELT,ALL,ALL,0,,,21600,Archived analysis input; see execution manifest for source hash
+database_total,fair,ICEWS,ALL,ALL,22,2002-01,2002-04,19200,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Belgium,Aggregated,2,2002-01,2002-02,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Belgium,CHN->Partner,2,2002-01,2002-02,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Belgium,Partner->CHN,2,2002-01,2002-02,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Canada,Partner->CHN,1,2002-01,2002-01,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Iran,Aggregated,1,2002-01,2002-01,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Iran,CHN->Partner,1,2002-01,2002-01,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Iran,Partner->CHN,2,2002-01,2002-02,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Italy,CHN->Partner,4,2002-01,2002-04,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Mexico,CHN->Partner,1,2002-01,2002-01,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Netherlands,CHN->Partner,3,2002-01,2002-03,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,Spain,Partner->CHN,1,2002-01,2002-01,256,Archived analysis input; see execution manifest for source hash
+series_detail,fair,ICEWS,United Arab Emirates,Partner->CHN,2,2002-01,2002-02,256,Archived analysis input; see execution manifest for source hash
+database_total,fair,PHOENIX,ALL,ALL,101,2002-01,2003-11,15525,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Australia,Aggregated,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Australia,CHN->Partner,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Australia,Partner->CHN,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Belgium,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Brazil,Aggregated,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Brazil,CHN->Partner,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Brazil,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Canada,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,France,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Germany,Aggregated,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Germany,CHN->Partner,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Germany,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Indonesia,Partner->CHN,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Iran,Aggregated,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Iran,CHN->Partner,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Iran,Partner->CHN,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Italy,Aggregated,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Italy,CHN->Partner,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Italy,Partner->CHN,5,2002-01,2002-05,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Mexico,Partner->CHN,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Netherlands,Aggregated,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Netherlands,CHN->Partner,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Netherlands,Partner->CHN,14,2002-01,2003-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Philippines,CHN->Partner,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Singapore,Aggregated,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Singapore,CHN->Partner,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Singapore,Partner->CHN,1,2002-01,2002-01,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Spain,Aggregated,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Spain,CHN->Partner,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,Spain,Partner->CHN,3,2002-01,2002-03,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,United Arab Emirates,Aggregated,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,United Arab Emirates,CHN->Partner,2,2002-01,2002-02,207,Archived analysis input; see execution manifest for source hash
+series_detail,fair,PHOENIX,United Arab Emirates,Partner->CHN,23,2002-01,2003-11,207,Archived analysis input; see execution manifest for source hash

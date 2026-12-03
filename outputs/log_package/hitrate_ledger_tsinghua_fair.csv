@@ -1,0 +1,279 @@
+﻿sample,database,event_id,country,event_date,event_ym,event_type,category,impact,h0_value,base_mean,base_t1,base_t2,base_t3,delta,delta3_exact,hit,tie,included,reason
+fair,Tsinghua,1,Australia,2002-10,2002-10,economic,Economic win-win cooperation,positive,4.5,4.5,4.5,4.5,4.5,0.0,0,False,True,True,
+fair,Tsinghua,2,Australia,2003-10,2003-10,economic,Economic win-win cooperation,positive,4.7,4.566666666666666,4.6,4.6,4.5,0.13333333333333333,2/5,True,False,True,
+fair,Tsinghua,3,Australia,2004-03,2004-03,economic,Economic win-win cooperation,positive,4.7,4.7,4.7,4.7,4.7,0.0,0,False,True,True,
+fair,Tsinghua,4,Australia,2005-05,2005-05,economic,Economic win-win cooperation,positive,5.0,4.933333333333334,5.0,4.9,4.9,0.06666666666666667,1/5,True,False,True,
+fair,Tsinghua,5,Australia,2006-04,2006-04,economic,Economic win-win cooperation,positive,5.2,5.1,5.1,5.1,5.1,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,6,Australia,2007-01,2007-01,economic,Economic win-win cooperation,positive,5.2,5.2,5.2,5.2,5.2,0.0,0,False,True,True,
+fair,Tsinghua,7,Australia,2009-07,2009-07,diplomatic,Detention / judicial dispute,negative,5.6,5.7,5.7,5.7,5.7,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,8,Australia,2015-06,2015-06,economic,Economic win-win cooperation,positive,6.7,6.6,6.6,6.6,6.6,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,9,Australia,2015-12,2015-12,economic,Economic win-win cooperation,positive,6.7,6.7,6.7,6.7,6.7,0.0,0,False,True,True,
+fair,Tsinghua,10,Australia,2017-12,2017-12,diplomatic,Policy shift / domestic politics,negative,5.9,6.166666666666667,6.1,6.2,6.2,-0.26666666666666666,-4/5,True,False,True,
+fair,Tsinghua,11,Australia,2018-08,2018-08,policy,Tech control / export restriction,negative,5.8,5.8,5.8,5.8,5.8,0.0,0,False,True,True,
+fair,Tsinghua,12,Australia,2020-04,2020-04,policy,Diplomatic protest / friction,negative,5.4,5.6,5.6,5.6,5.6,-0.19999999999999998,-3/5,True,False,True,
+fair,Tsinghua,13,Australia,2020-05,2020-05,economic,Economic sanction / tariff barrier,negative,5.0,5.533333333333333,5.4,5.6,5.6,-0.5333333333333333,-8/5,True,False,True,
+fair,Tsinghua,14,Australia,2021-09,2021-09,military,Security threat,negative,0.1,0.7,0.6,0.6,0.9,-0.6,-9/5,True,False,True,
+fair,Tsinghua,15,Australia,2023-08,2023-08,economic,Economic win-win cooperation,positive,-1.5,-1.5,-1.5,-1.5,-1.5,0.0,0,False,True,True,
+fair,Tsinghua,16,Australia,2024-03,2024-03,economic,Economic win-win cooperation,positive,-1.0,-1.1,-1.1,-1.1,-1.1,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,17,Belgium,2005-06,2005-06,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,18,Belgium,2008-05,2008-05,diplomatic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,19,Belgium,2014-04,2014-04,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,20,Belgium,2014-04,2014-04,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,21,Belgium,2021-10,2021-10,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,22,Brazil,2004-05,2004-05,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,23,Brazil,2004-05,2004-05,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,24,Brazil,2009-04,2009-04,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,25,Brazil,2009-05,2009-05,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,26,Brazil,2012-06,2012-06,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,27,Brazil,2014-07,2014-07,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,28,Brazil,2017-09,2017-09,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,29,Brazil,2019-07,2019-07,diplomatic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,30,Brazil,2023-03,2023-03,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,31,Brazil,2024-03,2024-03,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,32,Canada,2005-01,2005-01,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,33,Canada,2005-09,2005-09,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,34,Canada,2009-05,2009-05,economic,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,35,Canada,2012-09,2012-09,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,36,Canada,2018-12,2018-12,diplomatic,Detention / judicial dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,37,Canada,2018-12,2018-12,sanctions,Detention / judicial dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,38,Canada,2019-03,2019-03,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,39,Canada,2021-09,2021-09,diplomatic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,40,Canada,2022-05,2022-05,sanctions,Tech control / export restriction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,41,Canada,2024-10,2024-10,sanctions,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,42,France,2004-01,2004-01,strategic,Strategic partnership upgrade,positive,5.7,5.0,5.0,5.0,5.0,0.7000000000000001,21/10,True,False,True,
+fair,Tsinghua,43,France,2005-12,2005-12,economic,Economic win-win cooperation,positive,6.4,6.3,6.3,6.3,6.3,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,44,France,2006-10,2006-10,economic,Economic win-win cooperation,positive,6.6,6.5,6.5,6.5,6.5,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,45,France,2008-04,2008-04,diplomatic,Diplomatic protest / friction,negative,6.3,6.666666666666667,6.6,6.7,6.7,-0.3666666666666667,-11/10,True,False,True,
+fair,Tsinghua,46,France,2008-12,2008-12,diplomatic,Diplomatic protest / friction,negative,5.6,6.133333333333334,5.8,6.3,6.3,-0.5333333333333333,-8/5,True,False,True,
+fair,Tsinghua,47,France,2009-04,2009-04,diplomatic,Strategic partnership upgrade,positive,5.7,5.6,5.6,5.6,5.6,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,48,France,2014-03,2014-03,economic,Economic win-win cooperation,positive,6.4,6.233333333333333,6.3,6.2,6.2,0.16666666666666666,1/2,True,False,True,
+fair,Tsinghua,49,France,2015-03,2015-03,economic,Economic win-win cooperation,positive,6.5,6.5,6.5,6.5,6.5,0.0,0,False,True,True,
+fair,Tsinghua,50,France,2015-06,2015-06,economic,Economic win-win cooperation,positive,6.6,6.5,6.5,6.5,6.5,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,51,France,2019-11,2019-11,economic,Economic win-win cooperation,positive,6.8,6.8,6.8,6.8,6.8,0.0,0,False,True,True,
+fair,Tsinghua,52,France,2020-07,2020-07,policy,Tech control / export restriction,negative,6.6,6.766666666666667,6.7,6.8,6.8,-0.16666666666666666,-1/2,True,False,True,
+fair,Tsinghua,53,France,2021-03,2021-03,sanctions,Diplomatic protest / friction,negative,6.1,6.4,6.4,6.4,6.4,-0.3,-9/10,True,False,True,
+fair,Tsinghua,54,France,2025-03,2025-03,diplomatic,Cultural / people-to-people cooperation,positive,5.4,5.4,5.4,5.4,5.4,0.0,0,False,True,True,
+fair,Tsinghua,55,Germany,2004-05,2004-05,strategic,Strategic partnership upgrade,positive,5.6,5.466666666666667,5.5,5.5,5.4,0.13333333333333333,2/5,True,False,True,
+fair,Tsinghua,56,Germany,2010-07,2010-07,strategic,Strategic partnership upgrade,positive,6.1,5.966666666666667,6.0,6.0,5.9,0.13333333333333333,2/5,True,False,True,
+fair,Tsinghua,57,Germany,2014-03,2014-03,strategic,Strategic partnership upgrade,positive,6.7,6.5,6.5,6.5,6.5,0.19999999999999998,3/5,True,False,True,
+fair,Tsinghua,58,Germany,2015-03,2015-03,economic,Economic win-win cooperation,positive,6.8,6.8,6.8,6.8,6.8,0.0,0,False,True,True,
+fair,Tsinghua,59,Germany,2016-08,2016-08,economic,Economic sanction / tariff barrier,negative,6.9,6.866666666666666,6.9,6.9,6.8,0.03333333333333333,1/10,False,False,True,
+fair,Tsinghua,60,Germany,2018-10,2018-10,economic,Economic win-win cooperation,positive,6.9,6.9,6.9,6.9,6.9,0.0,0,False,True,True,
+fair,Tsinghua,61,Germany,2021-01,2021-01,economic,Economic win-win cooperation,positive,6.6,6.6,6.6,6.6,6.6,0.0,0,False,True,True,
+fair,Tsinghua,62,Germany,2022-02,2022-02,economic,Economic win-win cooperation,positive,5.9,5.966666666666667,5.9,5.9,6.1,-0.06666666666666667,-1/5,False,False,True,
+fair,Tsinghua,63,Germany,2022-11,2022-11,policy,Tech control / export restriction,negative,5.2,5.2,5.2,5.2,5.2,0.0,0,False,True,True,
+fair,Tsinghua,64,Germany,2023-06,2023-06,policy,Negative strategic positioning,negative,5.1,5.033333333333333,5.0,5.0,5.1,0.06666666666666667,1/5,False,False,True,
+fair,Tsinghua,65,Germany,2025-11,2025-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,event_month_outside_series
+fair,Tsinghua,66,India,2003-06,2003-06,diplomatic,Strategic partnership upgrade,positive,3.4,2.7,2.8,2.7,2.6,0.7000000000000001,21/10,True,False,True,
+fair,Tsinghua,67,India,2005-04,2005-04,strategic,Strategic partnership upgrade,positive,4.5,3.8,3.8,3.8,3.8,0.7000000000000001,21/10,True,False,True,
+fair,Tsinghua,68,India,2006-05,2006-05,military,Military / security cooperation,positive,4.6,4.6,4.6,4.6,4.6,0.0,0,False,True,True,
+fair,Tsinghua,69,India,2007-12,2007-12,military,Military / security cooperation,positive,5.0,5.0,5.0,5.0,5.0,0.0,0,False,True,True,
+fair,Tsinghua,70,India,2013-04,2013-04,border_standoff,Sovereignty dispute,negative,4.9,5.0,5.0,5.0,5.0,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,71,India,2014-09,2014-09,territorial,Sovereignty dispute,negative,5.5,5.3,5.3,5.3,5.3,0.19999999999999998,3/5,False,False,True,
+fair,Tsinghua,72,India,2017-06,2017-06,military,Sovereignty dispute,negative,4.5,5.166666666666667,5.1,5.1,5.3,-0.6666666666666666,-2,True,False,True,
+fair,Tsinghua,73,India,2017-08,2017-08,border_standoff,Military / security cooperation,positive,3.0,4.366666666666666,3.5,4.5,5.1,-1.3666666666666665,-41/10,False,False,True,
+fair,Tsinghua,74,India,2019-08,2019-08,diplomatic,Sovereignty dispute,negative,3.3,3.3,3.3,3.3,3.3,0.0,0,False,True,True,
+fair,Tsinghua,75,India,2020-06,2020-06,sanctions,Tech control / export restriction,negative,2.8,3.2,3.2,3.2,3.2,-0.39999999999999997,-6/5,True,False,True,
+fair,Tsinghua,76,India,2020-06,2020-06,military,Sovereignty dispute,negative,2.8,3.2,3.2,3.2,3.2,-0.39999999999999997,-6/5,True,False,True,
+fair,Tsinghua,77,India,2021-02,2021-02,diplomatic,Military / security cooperation,positive,2.4,2.4,2.4,2.4,2.4,0.0,0,False,True,True,
+fair,Tsinghua,78,India,2024-10,2024-10,border_standoff,Military / security cooperation,positive,1.6,1.5,1.5,1.5,1.5,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,79,Indonesia,2005-04,2005-04,strategic,Strategic partnership upgrade,positive,3.7,2.8,2.8,2.8,2.8,0.9,27/10,True,False,True,
+fair,Tsinghua,80,Indonesia,2009-06,2009-06,territorial,Detention / judicial dispute,negative,3.7,3.8,3.8,3.8,3.8,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,81,Indonesia,2013-10,2013-10,economic,Strategic partnership upgrade,positive,5.0,4.733333333333333,4.8,4.7,4.7,0.26666666666666666,4/5,True,False,True,
+fair,Tsinghua,82,Indonesia,2013-10,2013-10,economic,Economic win-win cooperation,positive,5.0,4.733333333333333,4.8,4.7,4.7,0.26666666666666666,4/5,True,False,True,
+fair,Tsinghua,83,Indonesia,2014-11,2014-11,economic,Economic win-win cooperation,positive,5.0,5.0,5.0,5.0,5.0,0.0,0,False,True,True,
+fair,Tsinghua,84,Indonesia,2015-03,2015-03,economic,Economic win-win cooperation,positive,5.2,5.0,5.0,5.0,5.0,0.19999999999999998,3/5,True,False,True,
+fair,Tsinghua,85,Indonesia,2015-10,2015-10,economic,Economic win-win cooperation,positive,5.2,5.2,5.2,5.2,5.2,0.0,0,False,True,True,
+fair,Tsinghua,86,Indonesia,2016-06,2016-06,territorial,Sovereignty dispute,negative,5.0,5.1,5.1,5.1,5.1,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,87,Indonesia,2018-05,2018-05,military,Military / security cooperation,positive,5.1,5.0,5.0,5.0,5.0,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,88,Indonesia,2020-01,2020-01,military,Sovereignty dispute,negative,5.0,3.2333333333333334,3.2,3.2,3.3,1.7666666666666666,53/10,False,False,True,
+fair,Tsinghua,89,Indonesia,2020-03,2020-03,crisis,Pandemic / disaster shock,negative,5.0,4.4,5.0,5.0,3.2,0.6,9/5,False,False,True,
+fair,Tsinghua,90,Indonesia,2021-05,2021-05,military,Pandemic / crisis aid,positive,5.0,5.0,5.0,5.0,5.0,0.0,0,False,True,True,
+fair,Tsinghua,91,Indonesia,2023-10,2023-10,economic,Economic win-win cooperation,positive,5.7,5.533333333333333,5.6,5.5,5.5,0.16666666666666666,1/2,True,False,True,
+fair,Tsinghua,92,Iran,2004-10,2004-10,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,93,Iran,2006-12,2006-12,sanctions,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,94,Iran,2010-06,2010-06,sanctions,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,95,Iran,2015-07,2015-07,diplomatic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,96,Iran,2018-05,2018-05,diplomatic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,97,Iran,2020-03,2020-03,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,98,Iran,2021-03,2021-03,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,99,Iran,2022-01,2022-01,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,100,Iran,2023-03,2023-03,diplomatic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,101,Iran,2023-07,2023-07,strategic,Multilateral / third-party meeting,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,102,Italy,2004-05,2004-05,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,103,Italy,2010-10,2010-10,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,104,Italy,2015-03,2015-03,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,105,Italy,2019-03,2019-03,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,106,Italy,2019-03,2019-03,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,107,Italy,2020-03,2020-03,crisis,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,108,Italy,2020-10,2020-10,policy,Tech control / export restriction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,109,Italy,2021-11,2021-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,110,Italy,2023-09,2023-09,diplomatic,Multilateral / third-party meeting,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,111,Italy,2023-12,2023-12,diplomatic,Policy shift / domestic politics,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,112,Italy,2024-07,2024-07,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,113,Japan,2005-04,2005-04,diplomatic,Diplomatic protest / friction,negative,-1.1,-0.36666666666666664,-0.8,-0.4,0.1,-0.7333333333333334,-11/5,True,False,True,
+fair,Tsinghua,114,Japan,2005-06,2005-06,territorial,Sovereignty dispute,negative,-1.6,-1.0666666666666667,-1.3,-1.1,-0.8,-0.5333333333333333,-8/5,True,False,True,
+fair,Tsinghua,115,Japan,2008-05,2008-05,economic,Strategic partnership upgrade,positive,1.7,0.9666666666666667,1.1,0.9,0.9,0.7333333333333334,11/5,True,False,True,
+fair,Tsinghua,116,Japan,2009-06,2009-06,diplomatic,Strategic partnership upgrade,positive,2.1,2.0,2.0,2.1,1.9,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,117,Japan,2010-04,2010-04,diplomatic,Multilateral / third-party meeting,positive,2.6,2.5,2.5,2.5,2.5,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,118,Japan,2010-09,2010-09,territorial,Sovereignty dispute,negative,1.5,2.8333333333333335,2.9,2.8,2.8,-1.3333333333333333,-4,True,False,True,
+fair,Tsinghua,119,Japan,2012-09,2012-09,territorial,Sovereignty dispute,negative,-2.8,0.6666666666666666,0.1,0.7,1.2,-3.466666666666667,-52/5,True,False,True,
+fair,Tsinghua,120,Japan,2013-11,2013-11,military,Sovereignty dispute,negative,-4.1,-3.8666666666666667,-4.0,-3.8,-3.8,-0.2333333333333333,-7/10,True,False,True,
+fair,Tsinghua,121,Japan,2014-07,2014-07,policy,Policy shift / domestic politics,negative,-5.0,-4.933333333333334,-5.0,-4.9,-4.9,-0.06666666666666667,-1/5,True,False,True,
+fair,Tsinghua,122,Japan,2015-07,2015-07,territorial,Sovereignty dispute,negative,-4.7,-4.7,-4.7,-4.7,-4.7,0.0,0,False,True,True,
+fair,Tsinghua,123,Japan,2018-06,2018-06,economic,Military / security cooperation,positive,-2.7,-3.3666666666666667,-2.7,-3.6,-3.8,0.6666666666666666,2,True,False,True,
+fair,Tsinghua,124,Japan,2020-11,2020-11,economic,Economic win-win cooperation,positive,-1.0,-1.0333333333333334,-1.1,-1.0,-1.0,0.03333333333333333,1/10,True,False,True,
+fair,Tsinghua,125,Japan,2021-04,2021-04,crisis,Diplomatic protest / friction,negative,-1.9,-1.1333333333333333,-1.3,-1.1,-1.0,-0.7666666666666666,-23/10,True,False,True,
+fair,Tsinghua,126,Japan,2022-08,2022-08,military,Sovereignty dispute,negative,-5.2,-4.966666666666667,-5.1,-4.9,-4.9,-0.2333333333333333,-7/10,True,False,True,
+fair,Tsinghua,127,Japan,2025-11,2025-11,policy,Negative strategic positioning,negative,,,,,,,,,,False,event_month_outside_series
+fair,Tsinghua,128,Malaysia,2004-05,2004-05,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,129,Malaysia,2013-10,2013-10,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,130,Malaysia,2014-03,2014-03,diplomatic,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,131,Malaysia,2016-11,2016-11,military,Military / security cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,132,Malaysia,2018-07,2018-07,economic,Policy shift / domestic politics,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,133,Malaysia,2019-04,2019-04,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,134,Malaysia,2020-02,2020-02,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,135,Malaysia,2020-04,2020-04,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,136,Malaysia,2023-12,2023-12,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,137,Malaysia,2024-06,2024-06,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,138,Malaysia,2025-04,2025-04,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,139,Mexico,2007-02,2007-02,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,140,Mexico,2008-10,2008-10,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,141,Mexico,2014-11,2014-11,economic,Policy shift / domestic politics,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,142,Mexico,2020-04,2020-04,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,143,Mexico,2021-02,2021-02,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,144,Mexico,2022-04,2022-04,economic,Policy shift / domestic politics,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,145,Mexico,2023-08,2023-08,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,146,Mexico,2024-04,2024-04,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,147,Mexico,2024-12,2024-12,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,148,Mexico,2025-12,2025-12,economic,Economic sanction / tariff barrier,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,149,Netherlands,2014-03,2014-03,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,150,Netherlands,2019-07,2019-07,diplomatic,Diplomatic protest / friction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,151,Netherlands,2020-03,2020-03,pandemic,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,152,Netherlands,2023-06,2023-06,sanctions,Tech control / export restriction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,153,Philippines,2005-03,2005-03,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,154,Philippines,2007-01,2007-01,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,155,Philippines,2009-03,2009-03,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,156,Philippines,2011-03,2011-03,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,157,Philippines,2012-04,2012-04,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,158,Philippines,2013-01,2013-01,diplomatic,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,159,Philippines,2016-07,2016-07,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,160,Philippines,2017-05,2017-05,diplomatic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,161,Philippines,2018-11,2018-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,162,Philippines,2019-06,2019-06,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,163,Philippines,2023-02,2023-02,military,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,164,Philippines,2023-08,2023-08,territorial,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,165,Russia,2004-10,2004-10,territorial,Strategic partnership upgrade,positive,8.0,7.833333333333333,7.9,7.8,7.8,0.16666666666666666,1/2,True,False,True,
+fair,Tsinghua,166,Russia,2005-08,2005-08,military,Military / security cooperation,positive,7.9,7.9,7.9,7.9,7.9,0.0,0,False,True,True,
+fair,Tsinghua,167,Russia,2006-01,2006-01,diplomatic,Cultural / people-to-people cooperation,positive,7.9,7.9,7.9,7.9,7.9,0.0,0,False,True,True,
+fair,Tsinghua,168,Russia,2008-10,2008-10,territorial,Strategic partnership upgrade,positive,8.1,8.1,8.1,8.1,8.1,0.0,0,False,True,True,
+fair,Tsinghua,169,Russia,2009-02,2009-02,diplomatic,Diplomatic protest / friction,negative,7.9,8.1,8.1,8.1,8.1,-0.19999999999999998,-3/5,True,False,True,
+fair,Tsinghua,170,Russia,2010-09,2010-09,economic,Economic win-win cooperation,positive,8.0,7.9,7.9,7.9,7.9,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,171,Russia,2011-06,2011-06,diplomatic,Strategic partnership upgrade,positive,8.0,8.0,8.0,8.0,8.0,0.0,0,False,True,True,
+fair,Tsinghua,172,Russia,2012-07,2012-07,diplomatic,Diplomatic protest / friction,negative,7.9,8.0,8.0,8.0,8.0,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,173,Russia,2014-05,2014-05,economic,Economic win-win cooperation,positive,8.0,8.0,8.0,8.0,8.0,0.0,0,False,True,True,
+fair,Tsinghua,174,Russia,2015-05,2015-05,strategic,Strategic partnership upgrade,positive,8.1,8.0,8.0,8.0,8.0,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,175,Russia,2019-06,2019-06,strategic,Strategic partnership upgrade,positive,8.2,8.2,8.2,8.2,8.2,0.0,0,False,True,True,
+fair,Tsinghua,176,Russia,2019-12,2019-12,economic,Economic win-win cooperation,positive,8.3,8.3,8.3,8.3,8.3,0.0,0,False,True,True,
+fair,Tsinghua,177,Russia,2022-02,2022-02,strategic,Strategic partnership upgrade,positive,8.3,8.3,8.3,8.3,8.3,0.0,0,False,True,True,
+fair,Tsinghua,178,Saudi Arabia,2016-01,2016-01,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,179,Saudi Arabia,2008-05,2008-05,crisis,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,180,Saudi Arabia,2008-06,2008-06,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,181,Saudi Arabia,2015-09,2015-09,crisis,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,182,Saudi Arabia,2019-09,2019-09,economic,Security threat,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,183,Saudi Arabia,2020-03,2020-03,economic,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,184,Saudi Arabia,2022-11,2022-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,185,Saudi Arabia,2023-06,2023-06,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,186,Saudi Arabia,2023-11,2023-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,187,Saudi Arabia,2025-05,2025-05,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,188,Saudi Arabia,2025-12,2025-12,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,189,Singapore,2003-11,2003-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,190,Singapore,2004-07,2004-07,diplomatic,Sovereignty dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,191,Singapore,2007-11,2007-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,192,Singapore,2008-10,2008-10,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,193,Singapore,2010-07,2010-07,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,194,Singapore,2016-11,2016-11,diplomatic,Detention / judicial dispute,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,195,Singapore,2017-08,2017-08,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,196,Singapore,2018-10,2018-10,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,197,Singapore,2023-04,2023-04,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,198,Singapore,2023-12,2023-12,economic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,199,Singapore,2024-11,2024-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,200,South Korea,2005-10,2005-10,economic,Economic sanction / tariff barrier,negative,5.0,4.966666666666667,5.0,5.0,4.9,0.03333333333333333,1/10,False,False,True,
+fair,Tsinghua,201,South Korea,2010-03,2010-03,military,Security threat,negative,6.1,6.1,6.1,6.1,6.1,0.0,0,False,True,True,
+fair,Tsinghua,202,South Korea,2010-11,2010-11,military,Security threat,negative,6.0,6.1,6.1,6.1,6.1,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,203,South Korea,2013-11,2013-11,territorial,Sovereignty dispute,negative,6.3,6.3,6.3,6.3,6.3,0.0,0,False,True,True,
+fair,Tsinghua,204,South Korea,2015-03,2015-03,economic,Economic win-win cooperation,positive,6.3,6.3,6.3,6.3,6.3,0.0,0,False,True,True,
+fair,Tsinghua,205,South Korea,2015-12,2015-12,economic,Economic win-win cooperation,positive,6.5,6.466666666666667,6.5,6.5,6.4,0.03333333333333333,1/10,True,False,True,
+fair,Tsinghua,206,South Korea,2016-07,2016-07,military,Security threat,negative,6.0,6.333333333333333,6.4,6.3,6.3,-0.3333333333333333,-1,True,False,True,
+fair,Tsinghua,207,South Korea,2016-08,2016-08,economic,Diplomatic protest / friction,negative,6.0,6.233333333333333,6.0,6.4,6.3,-0.2333333333333333,-7/10,True,False,True,
+fair,Tsinghua,208,South Korea,2017-03,2017-03,economic,Diplomatic protest / friction,negative,3.9,4.566666666666666,4.3,4.6,4.8,-0.6666666666666666,-2,True,False,True,
+fair,Tsinghua,209,South Korea,2017-10,2017-10,diplomatic,Strategic partnership upgrade,positive,3.3,3.466666666666667,3.3,3.5,3.6,-0.16666666666666666,-1/2,False,False,True,
+fair,Tsinghua,210,South Korea,2023-08,2023-08,strategic,Negative strategic positioning,negative,3.3,3.5,3.4,3.4,3.7,-0.19999999999999998,-3/5,True,False,True,
+fair,Tsinghua,211,South Korea,2024-06,2024-06,diplomatic,High-level visit,positive,3.3,3.2666666666666666,3.4,3.2,3.2,0.03333333333333333,1/10,True,False,True,
+fair,Tsinghua,212,Spain,2005-11,2005-11,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,213,Spain,2009-01,2009-01,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,214,Spain,2014-09,2014-09,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,215,Spain,2014-11,2014-11,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,216,Spain,2020-03,2020-03,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,217,Spain,2022-04,2022-04,policy,Tech control / export restriction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,218,Spain,2023-03,2023-03,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,219,Spain,2025-04,2025-04,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,220,Thailand,2003-10,2003-10,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,221,Thailand,2011-10,2011-10,diplomatic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,222,Thailand,2014-12,2014-12,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,223,Thailand,2015-12,2015-12,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,224,Thailand,2017-04,2017-04,military,Military / security cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,225,Thailand,2020-04,2020-04,pandemic,Pandemic / disaster shock,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,226,Thailand,2021-02,2021-02,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,227,Thailand,2023-09,2023-09,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,228,Thailand,2024-01,2024-01,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,229,Thailand,2025-02,2025-02,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,230,United Arab Emirates,2008-04,2008-04,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,231,United Arab Emirates,2012-01,2012-01,strategic,Strategic partnership upgrade,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,232,United Arab Emirates,2015-12,2015-12,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,233,United Arab Emirates,2017-02,2017-02,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,234,United Arab Emirates,2017-12,2017-12,economic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,235,United Arab Emirates,2018-03,2018-03,economic,Economic win-win cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,236,United Arab Emirates,2019-04,2019-04,sanctions,Tech control / export restriction,negative,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,237,United Arab Emirates,2020-06,2020-06,pandemic,Pandemic / crisis aid,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,238,United Arab Emirates,2023-07,2023-07,military,Military / security cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,239,United Arab Emirates,2024-11,2024-11,diplomatic,Cultural / people-to-people cooperation,positive,,,,,,,,,,False,country_absent_from_database
+fair,Tsinghua,240,United Kingdom,2004-05,2004-05,strategic,Strategic partnership upgrade,positive,4.6,4.033333333333333,3.9,4.1,4.1,0.5666666666666667,17/10,True,False,True,
+fair,Tsinghua,241,United Kingdom,2008-04,2008-04,economic,Economic win-win cooperation,positive,5.4,5.366666666666666,5.4,5.4,5.3,0.03333333333333333,1/10,True,False,True,
+fair,Tsinghua,242,United Kingdom,2012-04,2012-04,cultural,Cultural / people-to-people cooperation,positive,5.7,5.7,5.7,5.7,5.7,0.0,0,False,True,True,
+fair,Tsinghua,243,United Kingdom,2013-06,2013-06,economic,Economic win-win cooperation,positive,5.2,5.3,5.2,5.2,5.5,-0.09999999999999999,-3/10,False,False,True,
+fair,Tsinghua,244,United Kingdom,2015-03,2015-03,economic,Economic win-win cooperation,positive,4.9,4.933333333333334,4.9,5.0,4.9,-0.03333333333333333,-1/10,False,False,True,
+fair,Tsinghua,245,United Kingdom,2016-09,2016-09,economic,Economic win-win cooperation,positive,5.1,5.1,5.1,5.1,5.1,0.0,0,False,True,True,
+fair,Tsinghua,246,United Kingdom,2019-06,2019-06,diplomatic,Sovereignty dispute,negative,4.3,4.433333333333334,4.4,4.4,4.5,-0.13333333333333333,-2/5,True,False,True,
+fair,Tsinghua,247,United Kingdom,2020-06,2020-06,diplomatic,Sovereignty dispute,negative,2.8,3.3333333333333335,3.2,3.4,3.4,-0.5333333333333333,-8/5,True,False,True,
+fair,Tsinghua,248,United Kingdom,2020-07,2020-07,sanctions,Tech control / export restriction,negative,2.1,3.1333333333333333,2.8,3.2,3.4,-1.0333333333333334,-31/10,True,False,True,
+fair,Tsinghua,249,United Kingdom,2021-01,2021-01,diplomatic,Sovereignty dispute,negative,1.2,1.7,1.6,1.6,1.9,-0.5,-3/2,True,False,True,
+fair,Tsinghua,250,United Kingdom,2021-03,2021-03,sanctions,Diplomatic protest / friction,negative,0.3,1.2,0.8,1.2,1.6,-0.9,-27/10,True,False,True,
+fair,Tsinghua,251,United Kingdom,2022-11,2022-11,economic,Economic sanction / tariff barrier,negative,-2.8,-2.533333333333333,-2.6,-2.5,-2.5,-0.26666666666666666,-4/5,True,False,True,
+fair,Tsinghua,252,United Kingdom,2023-03,2023-03,strategic,Negative strategic positioning,negative,-2.9,-2.8,-2.8,-2.8,-2.8,-0.09999999999999999,-3/10,True,False,True,
+fair,Tsinghua,253,United States,2008-09,2008-09,economic,Economic win-win cooperation,positive,1.0,1.0333333333333334,1.1,1.0,1.0,-0.03333333333333333,-1/10,False,False,True,
+fair,Tsinghua,254,United States,2011-10,2011-10,strategic,Negative strategic positioning,negative,1.8,2.0,1.8,2.1,2.1,-0.19999999999999998,-3/5,True,False,True,
+fair,Tsinghua,255,United States,2016-07,2016-07,diplomatic,Sovereignty dispute,negative,-0.1,0.4,0.3,0.3,0.6,-0.5,-3/2,True,False,True,
+fair,Tsinghua,256,United States,2018-03,2018-03,economic,Economic sanction / tariff barrier,negative,-3.0,-1.8333333333333333,-2.0,-1.9,-1.6,-1.1666666666666667,-7/2,True,False,True,
+fair,Tsinghua,257,United States,2018-04,2018-04,sanctions,Tech control / export restriction,negative,-3.6,-2.3,-3.0,-2.0,-1.9,-1.3,-39/10,True,False,True,
+fair,Tsinghua,258,United States,2018-07,2018-07,sanctions,Economic sanction / tariff barrier,negative,-3.8,-3.433333333333333,-3.4,-3.3,-3.6,-0.3666666666666667,-11/10,True,False,True,
+fair,Tsinghua,259,United States,2018-12,2018-12,policy,Detention / judicial dispute,negative,-4.8,-4.766666666666667,-4.8,-4.9,-4.6,-0.03333333333333333,-1/10,True,False,True,
+fair,Tsinghua,260,United States,2019-05,2019-05,economic,Economic sanction / tariff barrier,negative,-5.3,-4.966666666666667,-5.0,-5.0,-4.9,-0.3333333333333333,-1,True,False,True,
+fair,Tsinghua,261,United States,2020-01,2020-01,economic,Economic win-win cooperation,positive,-5.9,-5.933333333333334,-6.0,-5.9,-5.9,0.03333333333333333,1/10,True,False,True,
+fair,Tsinghua,262,United States,2020-03,2020-03,crisis,Pandemic / disaster shock,negative,-6.1,-5.966666666666667,-6.0,-5.9,-6.0,-0.13333333333333333,-2/5,True,False,True,
+fair,Tsinghua,263,United States,2021-03,2021-03,strategic,Diplomatic protest / friction,negative,-7.6,-7.766666666666667,-7.7,-7.8,-7.8,0.16666666666666666,1/2,False,False,True,
+fair,Tsinghua,264,United States,2022-08,2022-08,policy,Sovereignty dispute,negative,-7.6,-7.4,-7.4,-7.4,-7.4,-0.19999999999999998,-3/5,True,False,True,
+fair,Tsinghua,265,United States,2024-05,2024-05,economic,Economic sanction / tariff barrier,negative,-6.0,-6.066666666666666,-6.0,-6.2,-6.0,0.06666666666666667,1/5,False,False,True,
+fair,Tsinghua,266,United States,2025-04,2025-04,economic,Economic sanction / tariff barrier,negative,-6.9,-6.4,-6.6,-6.4,-6.2,-0.5,-3/2,True,False,True,
+fair,Tsinghua,267,United States,2025-09,2025-09,economic,Economic win-win cooperation,positive,,,,,,,,,,False,event_month_outside_series
+fair,Tsinghua,268,Vietnam,2005-05,2005-05,economic,Economic win-win cooperation,positive,5.1,5.1,5.1,5.1,5.1,0.0,0,False,True,True,
+fair,Tsinghua,269,Vietnam,2011-06,2011-06,territorial,Sovereignty dispute,negative,5.9,6.166666666666667,6.1,6.2,6.2,-0.26666666666666666,-4/5,True,False,True,
+fair,Tsinghua,270,Vietnam,2011-06,2011-06,military,Sovereignty dispute,negative,5.9,6.166666666666667,6.1,6.2,6.2,-0.26666666666666666,-4/5,True,False,True,
+fair,Tsinghua,271,Vietnam,2014-05,2014-05,crisis,Sovereignty dispute,negative,4.8,5.4,5.4,5.4,5.4,-0.6,-9/5,True,False,True,
+fair,Tsinghua,272,Vietnam,2014-10,2014-10,economic,Economic win-win cooperation,positive,4.7,4.6,4.6,4.6,4.6,0.09999999999999999,3/10,True,False,True,
+fair,Tsinghua,273,Vietnam,2016-07,2016-07,territorial,Sovereignty dispute,negative,4.8,4.733333333333333,4.8,4.7,4.7,0.06666666666666667,1/5,False,False,True,
+fair,Tsinghua,274,Vietnam,2019-07,2019-07,territorial,Sovereignty dispute,negative,5.6,5.6,5.6,5.6,5.6,0.0,0,False,True,True,
+fair,Tsinghua,275,Vietnam,2021-06,2021-06,economic,Pandemic / crisis aid,positive,5.1,5.1,5.1,5.1,5.1,0.0,0,False,True,True,
+fair,Tsinghua,276,Vietnam,2022-06,2022-06,diplomatic,High-level visit,positive,5.3,5.3,5.3,5.3,5.3,0.0,0,False,True,True,
+fair,Tsinghua,277,Vietnam,2023-12,2023-12,diplomatic,Strategic partnership upgrade,positive,5.8,5.566666666666666,5.6,5.6,5.5,0.2333333333333333,7/10,True,False,True,
+fair,Tsinghua,278,Vietnam,2024-12,2024-12,economic,Economic win-win cooperation,positive,6.2,6.133333333333334,6.2,6.2,6.0,0.06666666666666667,1/5,True,False,True,

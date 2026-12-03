@@ -1,0 +1,6 @@
+Statistic,Value,Threshold,Interpretation
+Cohen Kappa,0.866,">0.61 (Landis and Koch, 1977)","Recomputed from both coding columns: 0.8658318, rounded to 0.866; category labels only"
+Raw agreement,88.0% (88/100),—,Recomputed from paired labels: 88 of 100 events coded identically
+Expected agreement,10.6%,—,Agreement expected by chance with 17 categories
+Sample size,100 events,">50 (Lombard et al., 2002)","100 events, stratified by category; the double coding covers the 100 category labels. Inclusion and valence were tested separately on 100 blind-coded events (Tables S5-5 and S5-6); because every reference event is included, inclusion is a false-positive check only (Lombard et al., 2002)"
+Second coder,"Independent, unfamiliar with original coding",—,Graduate student peer

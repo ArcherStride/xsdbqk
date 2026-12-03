@@ -1,0 +1,71 @@
+file,table_id,short_title,bytes
+Table_1_hit_rates.csv,1,Hit rates by database and calibre,1313
+Table_2_robustness_map.csv,2,Robustness map of the revised specification,1797
+Table_3_trade_path.csv,3,Trade path: common-window estimates and horse races,2582
+Table_4_opinion_path.csv,4,Opinion path: cross-national agreement and within-country estimates,1258
+Table_S3_1_secondary_estimates.csv,S3-1,Secondary estimates compiled in Section S3,1331
+Table_S4_1_sources_coverage.csv,S4-1,Sources and coverage of the four political-relations databases,997
+Table_S4_1b_phoenix_source_by_year.csv,S4-1b,"Phoenix source composition by year: China-dyad events from the NYT and SWB components, 2002-2019",2415
+Table_S4_2_master_ledger.csv,S4-2,"Master ledger of hypotheses, evidence and conclusions",1922
+Table_S5_Intercoder_reliability.csv,S5-1,Intercoder reliability for event categories (100-event sample),784
+Table_S5_Intercoder_detail.csv,S5-detail,Intercoder category detail for the 100-event sample,12919
+Table_S5_3_source_audit.csv,S5-3,Source audit of the 712-event criterion benchmark,3712
+Table_S5_3b_source_audit_eventlevel.csv,S5-3b,Event-level source audit of the 712-event criterion benchmark,194985
+Table_S5_4_interaction_rule.csv,S5-4,Interaction-rule records changed by the three-category revision,1452
+Table_S5_5_inclusion_valence_reliability.csv,S5-5,Blind second coding of valence and inclusion false positives,1829
+Table_S5_6_inclusion_valence_disagreements.csv,S5-6,Inclusion and valence disagreements with the independent second coder,3118
+Table_S6_1_sources.csv,S6-1,Metadata of six public-opinion data sources,2325
+Table_S6_2_pew_ckan.csv,S6-2,Pew Global Attitudes waves: CKAN resources and official-archive verification,9426
+Table_S6_3_gallup_datawrapper.csv,S6-3,Gallup World Affairs Datawrapper chart IDs,682
+Table_S6_4_coverage.csv,S6-4,Coverage of the six public-opinion sources,1322
+Table_S6_5_case_enumeration.csv,S6-5,Case enumeration for the opinion event analysis,5094
+Table_S6_5b_recount.csv,S6-5b,Recount of the case enumeration under alternative counting rules,1340
+Table_S6_6_robustness.csv,S6-6,Sample-exclusion robustness of the opinion models,3204
+Table_S6_7a_between_within_rho.csv,S6-7a,Between-country and within-country Spearman correlations,261
+Table_S6_7b_within_fe.csv,S6-7b,Within-country fixed-effects panel regressions,197
+Table_S6_7c_horse_race.csv,S6-7c,Same-equation horse race for the opinion models,386
+Table_S6_8_events.csv,S6-8,Event effects and interaction terms for the opinion models,689
+Table_S6_9_pew_weighted_robustness.csv,S6-9,Pew survey-weight sensitivity (eight waves),5342
+Table_S6_9b_13wave.csv,S6-9b,Thirteen-wave official-microdata weighted re-estimation,10293
+Table_S6_9b_2009_weight_sensitivity.csv,S6-9b-sens,"2009 alternative Pew weights (WEIGHTLL, COWEIGHT) as a partial-substitution sensitivity for Table S6-9b",2732
+Table_S6_10_pew_topline_check.csv,S6-10,Pew topline check of the opinion panel,4245
+Table_S6_11_opinion_vif.csv,S6-11,Opinion horse-race variance inflation factors,557
+Table_S7_Country_correlations.csv,S7,Country-level agreement between database pairs,3086
+Table_S7b_country_pair_correlations.csv,S7b,Country-pair correlations by database pair,5857
+Table_S7c_missing_data.csv,S7c,Missing-value ledger for the monthly indices,12877
+Table_S8_1_Aggregation_shift.csv,S8-1,Aggregation shift-constant sensitivity,709
+Table_S8_2_Aggregation_form.csv,S8-2,Aggregation-form sensitivity,537
+Table_S8_3_PPML_sensitivity.csv,S8-3,PPML sensitivity to aggregation variants,3536
+Table_S9_Hitrate_by_category.csv,S9-1,Hit rate by event category,6275
+Table_S9_1R_Hitrate_comparison.csv,S9-1R,Hit-rate comparison across samples and windows,23848
+Table_S9_Remote_talk.csv,S9-2,Remote-talk confounding check,2291
+Table_S9_2b_remote_ex2025.csv,S9-2b,Remote-talk estimates excluding 2025,3217
+Table_S9_3_baseline_window_robustness.csv,S9-3,Baseline-window robustness (t = -12..-7),1015
+Table_S11_Baseline_PPML_coefficients.csv,S11-1,"Baseline PPML regression results (GDELT, total trade, h=0)",1123
+Table_S11a_LP_GDELT.csv,S11-2a,"Distributed-lag trade estimates, GDELT",1517
+Table_S11b_LP_ICEWS.csv,S11-2b,"Distributed-lag trade estimates, ICEWS",1496
+Table_S11c_LP_Phoenix.csv,S11-2c,"Distributed-lag trade estimates, Phoenix",1520
+Table_S11d_LP_Tsinghua.csv,S11-2d,"Distributed-lag trade estimates, Tsinghua index",778
+Table_S11_Robustness_checks.csv,S11-3,Robustness checks for the baseline PPML model,3437
+Table_S11_Placebo_tests.csv,S11-4,Placebo tests for the baseline PPML model,1959
+Table_S11_5_AR1_cumulative.csv,S11-5,AR(1)-residual cumulative distributed-lag estimates,2375
+Table_S12a_Sanction_events.csv,S12-1,"Sanction and technology-control events against China, t=-1 to t=+2",3779
+Table_S12b_Sanction_direction.csv,S12-2,Direction of import changes around sanction events,1790
+Table_S13_common_window.csv,S13-1,Common-window trade estimates,10590
+Table_S13_lp.csv,S13-2,Distributed-lag trade estimates by database and window,19307
+Table_S14_hitrate_tests.csv,S14,"Hit-rate tests: McNemar, bootstrap and zero-change rules",17079
+Table_S14b_opinion_2019.csv,S14b,Opinion models excluding the partial 2019 wave,9523
+Table_S15_wcb.csv,S15,Trade wild cluster bootstrap (country clustering),3248
+Table_S15b_coefficient_equality.csv,S15b,Coefficient-equality tests,8609
+Table_S15c_inference_map.csv,S15c,Inference map for Table 3 Panel B and Table S15,18857
+Table_S15d_twoway_wcb.csv,S15d,Two-way score wild cluster bootstrap for Table 3 Panel B,23413
+Table_S16_media_density.csv,S16,"Media density, conflict intensity and cross-database agreement",6873
+Table_S17_dedup_volume.csv,S17,GDELT duplication and event-volume controls,2844
+Table_S18_multiplicity.csv,S18,Multiplicity ledger for the opinion path,9495
+Table_S19_category_heterogeneity.csv,S19,Event-category heterogeneity,19383
+Table_S19_summary.csv,S19-summary,Summary of the S19 category-heterogeneity families,994
+Table_S20_trade_test_ledger.csv,S20,Trade test hierarchy and result-generated diagnostics,2852
+Table_S21_same_transformation.csv,S21,Same-transformation sensitivity across all four instruments,8268
+Table_S22_trade_vif.csv,S22,Trade horse-race variance inflation factors,1077
+Table_S23_opinion_wcb.csv,S23,Small-cluster inference for the public-opinion models,3644
+Table_S24_MDD_TOST.csv,S24,Minimum detectable differences and TOST tests,22880

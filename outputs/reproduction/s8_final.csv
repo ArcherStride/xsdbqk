@@ -1,0 +1,11 @@
+Variant,Deduplicated,Coefficient,SE,P,N,Countries,Note
+ArithmeticMean,TRUE,0.0119232847555546,0.00272115759891688,1.17759162768766e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+DailyAM+MonthlyGM,TRUE,0.0100666304274196,0.00224202805287239,7.12344388495736e-06,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+Default(+11),TRUE,0.00993567859370231,0.00239552671065939,3.35983628254365e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+FullMonthGM,TRUE,0.00778377987290002,0.00203550333377877,0.000131299955051391,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+Median,TRUE,0.0113924071256068,0.00275129299564915,3.46177216683713e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+shift=10.1,TRUE,0.00951930374106181,0.00218567489757495,1.32875400131609e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+shift=10.5,TRUE,0.00975975139232625,0.00232664862907131,2.73150929239938e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+shift=11.0,TRUE,0.00993567859370231,0.00239552671065939,3.35983628254365e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+shift=12.0,TRUE,0.0101773487147979,0.00246705158451651,3.70238240634563e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954
+shift=15.0,TRUE,0.0106013071364296,0.00255809567629713,3.4097468694421e-05,4954,25,Complete cases after joining variant scores to the released panel; conventional quasi-Poisson SE; N=4954

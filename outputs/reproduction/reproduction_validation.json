@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "lead_joint": {
+    "F": 2.36487034319672,
+    "df1": 3,
+    "df2": 24,
+    "p": 0.0961891213792358
+  },
+  "trade_wcb_models": 8,
+  "opinion_wcb_models": 11,
+  "tsinghua_single_wcb_p": 0.07,
+  "lp_cells": 210,
+  "lp_coef_matches": 210,
+  "lp_se_matches": 210,
+  "lp_star_matches": 210,
+  "s8_variants": 10,
+  "s8_N": 4954,
+  "s16_density_coef": 0.0132506595049914,
+  "s16_density_p": 0.7654884278578362,
+  "s17_volume_growth": 8.03805160644047,
+  "s17_duplicate_share": 0.743039179871884,
+  "table1_GDELT_fair": "190/278",
+  "table1_Tsinghua_fair": "89/142",
+  "s21_rows": 33,
+  "s22_rows": 7
+}

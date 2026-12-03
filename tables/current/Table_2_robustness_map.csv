@@ -1,0 +1,10 @@
+Dimension,Specification,Result,Reading
+Time,Distributed-lag association (current shock and h = 1–6 lags entered jointly),"h = 0: β = 0.0103 (p = 0.026); cumulative 0.072 [0.008, 0.136]","Archived AR(1)-residual construction (Tables S11-3, S11-5); reported for transparency and not used in the final estimates"
+Time,Frequency-response scan,significant at k ≤ 6; decays to ~42% at k = 24 but remains significant,Robust in short-to-medium windows under country clustering
+Time,Truncated at 2019-03,Positive directional import estimate remains; export estimate is not significant,Flow- and window-specific sensitivity
+Sample,Excluding the U.S.,β = 0.0115 (p = 0.038),Robust under country clustering
+Sample,Excluding the pandemic period,Visit effect holds; remote-talk negative effect grows; sanction import effect not identified,Partially holds
+Cross-section,Interactions with trade dependence / FTA / development level,No significant interaction in the 500-permutation screen,No channel detected in these tests
+Cross-database,"ICEWS/Phoenix/Tsinghua: residual and frequency-scan constructions, total trade",No positive and significant total-trade estimate,"ICEWS 0.0025 (p = .515), Phoenix −0.0008 (p = .703) and Tsinghua −0.0027 (p = .391); distributed-lag import and export estimates are a different estimand and are reported in Figure 3A and Tables S11c–d"
+Cross-database,"Phoenix distributed-lag imports (PH-Total, h = 1–5)",Positive and significant at h = 1–5 (β = 0.005–0.009),"Short-lag import association within Phoenix’s coverage, which ends in March 2019; not unique to GDELT"
+Cross-database,"Tsinghua exports (single database, h = 0–6)","Negative at all horizons; significant at six of seven (h = 3, p = .0571)",Transformation- and period-sensitive; see Section 3.3

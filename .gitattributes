@@ -1,0 +1,4 @@
+# Keep the published bytes intact on every platform. MANIFEST.csv and
+# SHA256SUMS.csv record the hashes of the files as they were built, so no
+# end-of-line conversion may happen on checkout.
+* -text

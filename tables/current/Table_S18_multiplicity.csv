@@ -1,0 +1,61 @@
+family,role,test,db,term,estimate,se,p_raw,p_holm_family,n,n_countries,note
+P1. Within-country fixed effects (primary),primary,within_country_FE,Phoenix,score,0.119890590243342,0.0251872397557246,0.000213,,170.0,17.0,
+P1. Within-country fixed effects (primary),primary,within_country_FE,ICEWS,score,0.19045280836448,0.0496546605189765,0.001459,,170.0,17.0,
+P1. Within-country fixed effects (primary),primary,within_country_FE,GDELT,score,0.239691988016947,0.065845884640696,0.002204,,170.0,17.0,
+P1. Within-country fixed effects (primary),primary (exploratory),within_country_FE,Tsinghua,score,0.141154480494357,0.0533713429533555,0.026705,0.026705,113.0,10.0,10 clusters; labelled exploratory
+P2. Horse race (primary),primary,horse_race_3db,phoenix,phoenix_mean,0.0895728982380885,0.0238093539673956,0.001704,,170.0,17.0,claim 'only Phoenix significant' is a precision statement
+P2. Horse race (primary),primary,horse_race_3db,gdelt,gdelt_mean,0.111198704003034,0.0840524058490102,0.204443,,170.0,17.0,claim 'only Phoenix significant' is a precision statement
+P2. Horse race (primary),primary,horse_race_3db,icews,icews_mean,0.0768389865169671,0.065201033149267,0.25583,,170.0,17.0,claim 'only Phoenix significant' is a precision statement
+P2. Horse race (primary),auxiliary equality test,equality_GDELT_eq_Phoenix,GDELT vs Phoenix,gdelt=phoenix,0.0216258057649456,0.0977330927744694,0.824879,,170.0,17.0,p>0.8: no evidence coefficients differ
+P3. Between-country correlation (descriptive),descriptive diagnostic,between_country_spearman,Phoenix,rho,0.348039215686275,,0.184,,17.0,17.0,manuscript reports bootstrap CI only; p_boot computed here
+P3. Between-country correlation (descriptive),descriptive diagnostic,between_country_spearman,Tsinghua,rho,0.393939393939394,,0.327,,10.0,10.0,manuscript reports bootstrap CI only; p_boot computed here
+P3. Between-country correlation (descriptive),descriptive diagnostic,between_country_spearman,GDELT,rho,0.132352941176471,,0.645,,17.0,17.0,manuscript reports bootstrap CI only; p_boot computed here
+P3. Between-country correlation (descriptive),descriptive diagnostic,between_country_spearman,ICEWS,rho,-0.0049019607843137,,0.999,,17.0,17.0,manuscript reports bootstrap CI only; p_boot computed here
+S1. Direction asymmetry (secondary),secondary,neg_minus_pos_poll_change,Tsinghua,mean_diff,-0.599693322691864,0.108399895925043,0.000365,0.00146,10.0,10.0,country as unit
+S1. Direction asymmetry (secondary),secondary,neg_minus_pos_poll_change,GDELT,mean_diff,-0.364305147772726,0.126765276936759,0.011593,0.034779,16.0,16.0,country as unit
+S1. Direction asymmetry (secondary),secondary,neg_minus_pos_poll_change,ICEWS,mean_diff,-0.307696868667241,0.135633336352236,0.039638,0.079276,15.0,15.0,country as unit
+S1. Direction asymmetry (secondary),secondary,neg_minus_pos_poll_change,Phoenix,mean_diff,-0.178545242877418,0.128032195010972,0.183468,0.183468,16.0,16.0,country as unit
+S2. Negative events (secondary),secondary,E3e_exclude_US,ALL,has_negative,-0.218574989560367,0.0762325423168682,0.01175,0.08225,157.0,16.0,
+S2. Negative events (secondary),secondary,E3a_any_negative,ALL,has_negative,-0.189810264602527,0.0700397977597115,0.015451,0.092706,170.0,17.0,headline negative-event test
+S2. Negative events (secondary),secondary,E3b_type_split,ALL,has_other_neg,-0.212406465830391,0.109368880807291,0.069941,0.349705,170.0,17.0,
+S2. Negative events (secondary),secondary,E3b_type_split,ALL,has_sov,-0.147689480354214,0.0953953634378395,0.141129,0.564516,170.0,17.0,
+S2. Negative events (secondary),secondary,E3c_score_x_negative,GDELT,score_x_neg,0.144100554255576,0.114220571604714,0.225176,0.675528,170.0,17.0,
+S2. Negative events (secondary),secondary,E3c_score_x_negative,ICEWS,score_x_neg,0.0496493003688816,0.0760322139160155,0.523027,1.0,170.0,17.0,
+S2. Negative events (secondary),secondary,E3c_score_x_negative,Phoenix,score_x_neg,0.0368383338124627,0.0701012152337362,0.606441,1.0,170.0,17.0,
+S3. Signal gradient (secondary),secondary,E2a_monotonicity_F,ALL(events),n_state = n_gov,,,,,170.0,17.0,Not estimated; no monotonicity result or p-value is claimed.
+S3. Signal gradient (secondary),secondary,E2a_monotonicity_F,ALL(events),n_gov = n_third,,,,,170.0,17.0,Not estimated; no monotonicity result or p-value is claimed.
+S3. Signal gradient (secondary),secondary,E2b_out_eq_in,ALL(events),n_out=n_in,,,,,170.0,17.0,
+S3. Signal gradient (secondary),secondary,E2b_direction,ALL(events),n_in,0.183874393758437,0.0434114813537944,0.00063,0.00315,170.0,17.0,
+S3. Signal gradient (secondary),secondary,E2a_level,ALL(events),n_gov,0.276945048461342,0.0760704544105039,0.002202,0.008808,170.0,17.0,database-independent event counts
+S3. Signal gradient (secondary),secondary,E2b_direction,ALL(events),n_out,0.244315316159488,0.083708619703142,0.010045,0.030135,170.0,17.0,
+S3. Signal gradient (secondary),secondary,E2a_level,ALL(events),n_state,0.156827599081771,0.0579216478413769,0.015529,0.031058,170.0,17.0,database-independent event counts
+S3. Signal gradient (secondary),secondary,E2a_level,ALL(events),n_third,-0.207701965139549,0.126562634726438,0.120284,0.120284,170.0,17.0,database-independent event counts
+S4. Interactions (secondary),secondary,E1a_score_x_event,ICEWS,score_x_event,0.172829374143075,0.0960398255113452,0.090815,0.817335,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_positive,ICEWS,score_x_mod,0.149734761405029,0.113712126462012,0.20646,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E1a_score_x_event,GDELT,score_x_event,0.0831885790379933,0.122566676589961,0.507014,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_positive,GDELT,score_x_mod,0.0815991200148051,0.128477477302791,0.534326,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_conflict,GDELT,score_x_mod,0.0571997003100603,0.102434666443474,0.584301,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E1a_score_x_event,Phoenix,score_x_event,0.0317087231843051,0.0582990213258266,0.59401,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_positive,Phoenix,score_x_mod,0.020580382730867,0.0632497742843906,0.749108,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_conflict,ICEWS,score_x_mod,0.011985838843708,0.0731308233900959,0.871866,1.0,170.0,17.0,
+S4. Interactions (secondary),secondary,E4_has_conflict,Phoenix,score_x_mod,-0.0094295771555455,0.0626545831405661,0.88225,1.0,170.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R2_exclude_JP,Phoenix,score,0.119254727512838,0.0249014708710229,0.000239,0.004541,158.0,16.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R5_2008_2019,Phoenix,score,0.12632350870846,0.0269372365721173,0.000246,0.004541,151.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R1_exclude_US,Phoenix,score,0.121380553434146,0.0261583287182976,0.00032,0.00544,157.0,16.0,
+S5. Robustness perturbations,robustness,T1.4_FE_exclude_US_JP,Phoenix,score,0.120403906752166,0.0259644838738485,0.000384,0.006144,145.0,15.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R5_2008_2019,ICEWS,score,0.198406426589286,0.0450571595304489,0.000444,0.00666,151.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R1_exclude_US,ICEWS,score,0.193155050700003,0.0503589594758309,0.001621,0.022694,157.0,16.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R5_2008_2019,GDELT,score,0.272477034199818,0.0748336323070061,0.0022,0.0286,151.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R2_exclude_JP,ICEWS,score,0.172824521202339,0.0478920406716626,0.00258,0.03096,158.0,16.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R1_exclude_US,GDELT,score,0.244469447079279,0.0690660348873659,0.002972,0.032692,157.0,16.0,
+S5. Robustness perturbations,robustness,T1.4_FE_exclude_US_JP,ICEWS,score,0.17462161574319,0.0487558556422604,0.003007,0.032692,145.0,15.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R2_exclude_JP,GDELT,score,0.210052017619122,0.0681858335561757,0.007613,0.068517,158.0,16.0,
+S5. Robustness perturbations,robustness,E3_neg_R5_2008_2019,ALL,has_negative,-0.201483647167142,0.0703646346086629,0.011264,0.090112,151.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_exclude_US_JP,GDELT,score,0.212766452506694,0.073069545736813,0.011373,0.090112,145.0,15.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R4_exclude_2019,ICEWS,score,0.152241902903021,0.0568348619578853,0.016476,0.098856,153.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R4_exclude_2019,GDELT,score,0.177624623882438,0.0674285144108384,0.018039,0.098856,153.0,17.0,
+S5. Robustness perturbations,robustness,T1.4_FE_R4_exclude_2019,Phoenix,score,0.0686551698771489,0.0268792426895974,0.021222,0.098856,153.0,17.0,
+S5. Robustness perturbations,robustness,E3_neg_exclude_US_JP,ALL,has_negative,-0.19417083989539,0.0844725260543931,0.037448,0.112344,145.0,15.0,
+S5. Robustness perturbations,robustness,E3_neg_R2_exclude_JP,ALL,has_negative,-0.163541391621521,0.0749787676025012,0.0455,0.112344,158.0,16.0,
+S5. Robustness perturbations,robustness,E3_neg_R4_exclude_2019,ALL,has_negative,-0.135348755528891,0.0922076172706776,0.161523,0.161523,153.0,17.0,
+# Notes: 59 unique tests. Seven designated primary tests: four within-country FE and three horse-race coefficients. P3 is descriptive; the equality test is auxiliary; E2a rows are explicitly unestimated. Secondary and robustness tests use Holm within their stated families. No prospective registration is claimed.,,,,,,,,,,,

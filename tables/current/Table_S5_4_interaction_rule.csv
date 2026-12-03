@@ -1,0 +1,9 @@
+country_en,event_date,event_name,event_type_original,event_category_en,is_interaction_original,is_interaction_current_category,hit_rate_eligible
+Belgium,2020-04,Xi Jinping and King Philippe exchange messages on COVID-19 cooperation,leader_visit,Pandemic / crisis aid,True,False,False
+India,2025-04,75th anniversary of diplomatic relations congratulatory messages,leader_visit,Cultural / people-to-people cooperation,True,False,False
+Iran,2023-07,Iran officially becomes full member of Shanghai Cooperation Organization,strategic,Multilateral / third-party meeting,False,True,True
+Italy,2023-09,Italy-China Intergovernmental Committee meeting,diplomatic,Multilateral / third-party meeting,False,True,True
+Japan,2010-04,"Fifth round of trilateral senior foreign affairs officials' consultation of China, Japan and the ROK in Jeju",diplomatic,Multilateral / third-party meeting,False,True,True
+South Korea,2024-06,First vice-ministerial China-ROK 2+2 diplomatic and security dialogue,diplomatic,High-level visit,False,True,True
+Vietnam,2022-06,Foreign Ministry Director-General Liu Jinsong met with Vietnamese Ambassador to China Pham Sao Mai,diplomatic,High-level visit,False,True,True
+# Notes: Seven records whose original interaction flag differs from the revised category label; the original flag gives 434/278 and the current category rule gives 437/275. hit_rate_eligible preserves the original design and is not a source-independence claim.,,,,,,,

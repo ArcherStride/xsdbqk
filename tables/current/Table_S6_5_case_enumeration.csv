@@ -1,0 +1,33 @@
+row_type,event_id,event_group_cn,country,year,event_name,impact,direction,delta_poll_z,prev_year,prev_gap_years,cy_id,in_19_event_subset,in_15_agree_subset,neg_24_flag,neg_18_decline_flag
+event,1,Sanctions + Tech Control,Australia,2018,Australia bans Huawei from 5G,negative,decrease,-0.985,2017,1,Australia_2018,1,1,1,1
+event,2,Sanctions + Tech Control,Canada,2019,China suspends canola seed licences of Richardson and Viterra,negative,decrease,-1.209,2018,1,Canada_2019,1,1,1,1
+event,3,Sanctions + Tech Control,Germany,2016,Midea acquires Kuka amid technology concerns,negative,no_change,-0.036,2014,2,Germany_2016,1,0,1,0
+event,4,Sanctions + Tech Control,United States,2018,Steel/aluminum tariffs imposed,negative,decrease,-0.225,2017,1,United States_2018,1,1,1,1
+event,5,Sanctions + Tech Control,United States,2018,US bans ZTE from tech exports,negative,decrease,-0.225,2017,1,United States_2018,1,1,1,1
+event,6,Sanctions + Tech Control,United States,2018,Trade War Begins,negative,decrease,-0.225,2017,1,United States_2018,1,1,1,1
+event,7,Sanctions + Tech Control,United States,2019,US hikes tariffs on $200B goods,negative,decrease,-1.006,2018,1,United States_2019,1,1,1,1
+event,8,Diplomatic Protest,France,2008,Olympic torch relay disrupted in Paris,negative,decrease,-2.722,2006,2,France_2008,1,1,1,1
+event,9,Diplomatic Protest,France,2008,Sarkozy meets Dalai Lama in Poland,negative,decrease,-2.722,2006,2,France_2008,1,1,1,1
+event,10,Diplomatic Protest,Netherlands,2019,22 countries including the Netherlands send joint UNHRC letter criticizing China's Xinjiang policy,negative,decrease,-0.84,2018,1,Netherlands_2019,1,1,1,1
+event,11,Diplomatic Protest,Russia,2009,New Star cargo ship sunk by Russian coast guard,negative,no_change,-0.029,2008,1,Russia_2009,1,0,1,0
+event,12,Diplomatic Protest,Russia,2012,Russian coast guard fires on Chinese fishing vessel,negative,decrease,-0.102,2011,1,Russia_2012,1,1,1,1
+event,13,Diplomatic Protest,South Korea,2017,Lotte stores closed in China amid THAAD retaliation,negative,decrease,-1.636,2014,3,South Korea_2017,1,1,1,1
+event,14,Military/Security,India,2006,India-China defence ministers MOU,positive,decrease,-0.652,2005,1,India_2006,0,0,0,0
+event,15,Military/Security,India,2017,Doklam Standoff Disengagement,positive,decrease,-0.355,2016,1,India_2017,0,0,0,0
+event,16,Military/Security,Indonesia,2018,China participates in Indonesia-hosted Komodo-2018 multilateral naval exercise,positive,decrease,-0.326,2017,1,Indonesia_2018,0,0,0,0
+event,17,Military/Security,Japan,2018,China-Japan maritime liaison starts,positive,increase,0.21,2017,1,Japan_2018,0,0,0,0
+event,18,Military/Security,South Korea,2010,ROKS Cheonan sinking,negative,decrease,-0.224,2009,1,South Korea_2010,0,0,1,1
+event,19,Military/Security,South Korea,2010,Yeonpyeong Island shelling,negative,decrease,-0.224,2009,1,South Korea_2010,0,0,1,1
+event,20,Detention/Judicial,Canada,2018,China detains Canadians Kovrig and Spavor ('Two Michaels'),negative,decrease,-0.087,2017,1,Canada_2018,1,1,1,1
+event,21,Detention/Judicial,Canada,2018,Meng Wanzhou arrested,negative,decrease,-0.087,2017,1,Canada_2018,1,1,1,1
+event,22,Detention/Judicial,Indonesia,2009,Indonesia detains 75 Chinese fishermen,negative,no_change,0.007,2008,1,Indonesia_2009,1,0,1,0
+event,23,Detention/Judicial,United States,2018,Huawei CFO Meng Wanzhou arrested,negative,decrease,-0.225,2017,1,United States_2018,1,1,1,1
+event,24,Cultural Cooperation,Brazil,2017,Visa facilitation agreement enters into force,positive,increase,0.557,2014,3,Brazil_2017,0,0,0,0
+event,25,Cultural Cooperation,Russia,2006,Russia Year in China launched,positive,increase,0.246,2005,1,Russia_2006,0,0,0,0
+event,26,Cultural Cooperation,United Kingdom,2012,China-UK High-Level People-to-People Exchange Mechanism launched,positive,decrease,-0.659,2011,1,United Kingdom_2012,0,0,0,0
+event,27,Domestic Politics,Australia,2017,Foreign Interference Laws,negative,increase,0.55,2016,1,Australia_2017,0,0,1,0
+event,28,Domestic Politics,Japan,2014,Japan allows collective self-defense,negative,increase,0.087,2013,1,Japan_2014,0,0,1,0
+event,29,Domestic Politics,Mexico,2014,Mexico cancels USD 3.7 billion Chinese-led bullet train contract,negative,decrease,-0.087,2013,1,Mexico_2014,0,0,1,1
+event,30,Negative Strategic Positioning,United States,2011,Pivot to Asia announced,negative,no_change,0.008,2010,1,United States_2011,1,0,1,0
+event,31,Pandemic Shock,Canada,2009,China bans Canadian pork imports over H1N1; Canada protests,negative,decrease,-0.311,2005,4,Canada_2009,1,1,1,1
+"# Notes: 31 enumerated cases: one row per event with country-year identifier (cy_id), polling gap, polling change (delta_poll_z) and reproduction flags for four counting rules (the 19-event subset, the 15/19 subset, the 24 negative events, and the 18 country-year declines). Counting-rule summary in Table S6-5b. Of the 31 events, 26 fall in the ten smallest criterion categories; five economic-sanction events are included as mechanism-relevant cases. The table is not a probability sample. Direction codes: decrease / increase / no_change.",,,,,,,,,,,,,,,

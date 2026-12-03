@@ -1,0 +1,5 @@
+﻿,Shock specification,Trade flow,h=0,h=1,h=2,h=3,h=4,h=5,h=6
+,Tsinghua shock,Trade_Exports,-0.009* (0.005),-0.012* (0.006),-0.013* (0.005),-0.010 (0.005),-0.011* (0.005),-0.012* (0.005),-0.011** (0.004)
+,Tsinghua shock,Trade_Imports,-0.002 (0.008),0.001 (0.007),0.003 (0.007),0.005 (0.008),0.006 (0.006),0.006 (0.005),0.004 (0.006)
+,Tsinghua shock,Trade_Total,-0.005 (0.005),-0.006 (0.006),-0.005 (0.006),-0.004 (0.006),-0.004 (0.005),-0.004 (0.004),-0.005 (0.004)
+Note: *** p < 0.001, ** p < 0.01, * p < 0.05 (two-tailed). Cells show coefficient (standard error); country-clustered standard errors. All coefficient/SE pairs were re-estimated from the released monthly series and panel. These are distributed-lag associations, not future-outcome local projections.

@@ -1,0 +1,14 @@
+,Variable,Coefficient,Std. error,z-statistic,P-value
+,Political shock (z-scored monthly GDELT index),0.013*,(0.006),2.22,0.026
+,ln(GDP_i \times GDP_j),0.769***,(0.214),3.60,0.000
+,ln(exchange rate),-0.045,(0.147),-0.30,0.761
+,FTA dummy,-0.101,(0.079),-1.28,0.201
+,Observations,6685,,,
+,Pseudo R-squared,0.9699,,,
+,Log-likelihood,-793162.43,,,
+,Deviance,1517049.91,,,
+,Country FE,Yes,,,
+,YearMonth FE,Yes,,,
+,Clustering,Country,,,
+,,,,,
+"# Notes: Dependent variable: total bilateral trade (Trade_Total). Political shock = z-scored GDELT aggregated index (baseline specification). Controls: ln(GDP_i x GDP_j), ln(exchange rate), FTA dummy. Fixed effects: country (ISO) and year-month (YearMonth). Standard errors clustered at country level. *** p < 0.001, ** p < 0.01, * p < 0.05. The submitted file already used the 0.001/0.01/0.05 scale; the legend spelling is harmonised with the other SI tables and no coefficient, standard error, z-statistic, p-value or star was changed. The 0.013* coefficient for the political shock corresponds to p=0.026; the 0.769*** coefficient for ln(GDP_i x GDP_j) corresponds to p=0.000.",,,,,

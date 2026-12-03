@@ -1,0 +1,17 @@
+Item,GDELT,ICEWS,Phoenix,Tsinghua index
+"Panel A. Common window 2002-01–2019-03, single database (reference); country clustering; n = 4,782 (GDELT), 4,780 (ICEWS), 4,767 (Phoenix), 2,236 (Tsinghua, 11 countries)",,,,
+Total trade,0.0041 (0.275),−0.0003 (0.913),−0.0006 (0.793),0.0049 (0.406)
+Imports,0.0118 (0.044),0.0038 (0.325),0.0054 (0.125),0.0069 (0.371)
+Exports,0.0000 (0.999),−0.0035 (0.255),−0.0045 (0.072),0.0012 (0.797)
+"Panel B. Common-window horse races; two-way (country × year-month) clustering; n = 4,765 (three-database), 2,235 (four-database)",,,,
+"Total trade, 3-database, 25 countries",0.0048 (0.110),0.0004 (0.894),−0.0012 (0.574),—
+"Imports, 3-database, 25 countries",0.0113 (0.014),0.0029 (0.533),0.0037 (0.271),—
+"Exports, 3-database, 25 countries",0.0010 (0.737),−0.0013 (0.659),−0.0044 (0.088),—
+"Total trade, 4-database, 11 countries",0.0080 (0.063),−0.0016 (0.781),−0.0025 (0.336),0.0058 (0.449)
+"Imports, 4-database, 11 countries",0.0174 (0.008),0.0041 (0.592),0.0027 (0.584),0.0048 (0.649)
+"Exports, 4-database, 11 countries",0.0023 (0.605),−0.0058 (0.186),−0.0062 (0.005),0.0040 (0.509)
+Panel C. Observed-window single database (robustness; not comparable with Panel A); country clustering,,,,
+"Total trade, h = 0",0.0127 (0.026),0.0024 (0.608),−0.0006 (0.793),−0.0050 (0.346)
+"Cumulative total trade, h = 0–6",0.0823,0.0001,0.0076,−0.0333
+"Cumulative imports / exports, h = 0–6",0.1063 / 0.0794,—,—,—
+"# Notes: Panel A reports single-database PPML-HDFE estimates over the common January 2002–March 2019 window, with shocks re-standardised inside the window and country-clustered standard errors. Panel B reports horse-race estimates over the same window with two-way (country × year-month) p values; Table S15c maps the estimators, and Table S15d reports two-way score wild cluster bootstrap p values as p_wcb_twoway (p_wcr_twoway is a scale diagnostic only). Panel C retains observed-window estimates as a robustness comparison and is not comparable with Panel A. Its cumulative values are sums of distributed-lag coefficients, not the cumulative-shock coefficients in Table 2 and Figure 5C; the GDELT sample is 6,685 against 6,535 in Figure 5C. All models include country and year-month fixed effects and the controls in Section 2.4; four-database models cover 11 countries. Joint tests do not reject, and MDDs are 0.009–0.047 (Table S24), so non-rejection is not equivalence. Panel B uses the AR(1)-residual construction; level-z results are in Table S21. Cells marked — are not estimated.",,,,

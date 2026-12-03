@@ -1,0 +1,39 @@
+section,dependent,term,coef,se,t,p,ci_lo,ci_hi,coef_std,pearson,spearman,n,r2,vif,note
+A_multivariate_HC1,GDELT-ICEWS,log_density,0.0133,0.0444,0.298,0.7655,-0.0738,0.1003,0.08,,,25.0,0.764,8.18,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-ICEWS,conflict_share,0.139,0.0245,5.675,0.0,0.091,0.187,0.041,,,25.0,0.764,2.91,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-ICEWS,log_trade,0.0659,0.0391,1.687,0.0915,-0.0107,0.1425,0.243,,,25.0,0.764,2.32,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-ICEWS,sd_index,-0.0065,0.0527,-0.124,0.9011,-0.1098,0.0967,-0.011,,,25.0,0.764,5.79,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-ICEWS,const,0.3194,0.0211,15.139,0.0,0.2781,0.3608,,,,25.0,0.764,,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,mechanical_mean_3pairs,log_density,-0.0158,0.0383,-0.412,0.6806,-0.0909,0.0593,-0.112,,,25.0,0.809,8.18,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,mechanical_mean_3pairs,conflict_share,0.1247,0.0217,5.754,0.0,0.0822,0.1671,0.043,,,25.0,0.809,2.91,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,mechanical_mean_3pairs,log_trade,0.0802,0.026,3.087,0.002,0.0293,0.1312,0.346,,,25.0,0.809,2.32,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,mechanical_mean_3pairs,sd_index,-0.0208,0.0329,-0.632,0.5274,-0.0853,0.0437,-0.039,,,25.0,0.809,5.79,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,mechanical_mean_3pairs,const,0.2243,0.0162,13.807,0.0,0.1925,0.2562,,,,25.0,0.809,,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-Tsinghua,log_density,0.1193,0.2546,0.469,0.6393,-0.3797,0.6184,0.336,,,11.0,0.389,10.27,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-Tsinghua,conflict_share,0.0965,0.1964,0.491,0.6231,-0.2884,0.4815,0.014,,,11.0,0.389,3.82,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-Tsinghua,log_trade,0.1208,0.17,0.711,0.4774,-0.2125,0.4541,0.269,,,11.0,0.389,2.13,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-Tsinghua,sd_index,0.1057,0.2941,0.36,0.7192,-0.4707,0.6821,0.074,,,11.0,0.389,11.84,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+A_multivariate_HC1,GDELT-Tsinghua,const,0.0109,0.106,0.103,0.9183,-0.1969,0.2187,,,,11.0,0.389,,OLS with HC1; dependent = Fisher-z of country-level Spearman; predictors standardized (z-scores); coefficient = per 1 SD
+B_bivariate,GDELT-ICEWS,log_density,,,,,,,,0.647,0.621,25.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-ICEWS,conflict_share,,,,,,,,0.777,0.7,25.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-ICEWS,log_trade,,,,,,,,0.504,0.358,25.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-ICEWS,sd_index,,,,,,,,-0.258,-0.245,25.0,,,bivariate Pearson/Spearman
+B_bivariate,mechanical_mean_3pairs,log_density,,,,,,,,0.673,0.654,25.0,,,bivariate Pearson/Spearman
+B_bivariate,mechanical_mean_3pairs,conflict_share,,,,,,,,0.751,0.762,25.0,,,bivariate Pearson/Spearman
+B_bivariate,mechanical_mean_3pairs,log_trade,,,,,,,,0.595,0.428,25.0,,,bivariate Pearson/Spearman
+B_bivariate,mechanical_mean_3pairs,sd_index,,,,,,,,-0.317,-0.277,25.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-Tsinghua,log_density,,,,,,,,0.359,0.336,11.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-Tsinghua,conflict_share,,,,,,,,0.466,0.309,11.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-Tsinghua,log_trade,,,,,,,,0.448,0.336,11.0,,,bivariate Pearson/Spearman
+B_bivariate,GDELT-Tsinghua,sd_index,,,,,,,,-0.06,-0.118,11.0,,,bivariate Pearson/Spearman
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,sd_gdelt,-0.271,,,0.1921,,,,-0.271,-0.245,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,cv_gdelt,0.377,,,0.0626,,,,0.377,0.485,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,iqr_gdelt,0.055,,,0.7967,,,,0.055,-0.117,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,abs_change_mean,-0.436,,,0.0282,,,,-0.436,-0.446,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,conflict_share,0.724,,,0.0,,,,0.724,0.618,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+C_mechanical_variance_diagnostic,GDELT-ICEWS rho,log_articles,0.645,,,0.0003,,,,0.645,0.626,25.0,,,country-level association between agreement rho and the listed dyad characteristic
+D_VIF,design matrix (N=25),log_density,8.18,,,,,,,,,25.0,,8.18,VIF; >5 indicates collinearity (log_density vs log_trade r=0.73; vs sd_index r=-0.78)
+D_VIF,design matrix (N=25),conflict_share,2.91,,,,,,,,,25.0,,2.91,VIF; >5 indicates collinearity (log_density vs log_trade r=0.73; vs sd_index r=-0.78)
+D_VIF,design matrix (N=25),log_trade,2.32,,,,,,,,,25.0,,2.32,VIF; >5 indicates collinearity (log_density vs log_trade r=0.73; vs sd_index r=-0.78)
+D_VIF,design matrix (N=25),sd_index,5.79,,,,,,,,,25.0,,5.79,VIF; >5 indicates collinearity (log_density vs log_trade r=0.73; vs sd_index r=-0.78)
+"# Notes: Continuous predictors are standardized before estimation; coefficients are per 1-SD increase. The log-density coefficient of 0.013 is per 1 SD of log density. Media density is constructed from GDELT article counts and is therefore not independent of the audited GDELT instrument. With 25 dyads and collinearity, the model cannot separate media-density from conflict mechanisms; neither a non-significant density coefficient nor a significant conflict-share coefficient identifies a causal mechanism.",,,,,,,,,,,,,,,

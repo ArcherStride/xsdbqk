@@ -1,0 +1,44 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+eligible event records: 278  (impact: {'positive': 168, 'negative': 110})
+
+=== recomputed hit rates (exact arithmetic) ===
+database sample   N  hits     pct  ties  ties_as_half_pct  tie_excluded_pct  excluded                                              excl_reason
+   GDELT   fair 278   190 68.3453     0           68.3453           68.3453         0                                                         
+   GDELT common 166   108 65.0602     0           65.0602           65.0602         0                                                         
+   ICEWS   fair 236   156 66.1017     0           66.1017           66.1017        42                               event_month_outside_series
+   ICEWS common 166   108 65.0602     0           65.0602           65.0602         0                                                         
+ Phoenix   fair 166   108 65.0602     1           65.3614           65.4545       112                               event_month_outside_series
+ Phoenix common 166   108 65.0602     1           65.3614           65.4545         0                                                         
+Tsinghua   fair 142    89 62.6761    38           76.0563           85.5769       136 country_absent_from_database; event_month_outside_series
+Tsinghua common  93    60 64.5161    24           77.4194           86.9565        73                             country_absent_from_database
+
+=== comparison with the manuscript Table 1 (fair / common) ===
+  GDELT     fair    manuscript 190/278 =  68.35%  |  recomputed 190/278 =  68.35%  MATCH
+  GDELT     common  manuscript 108/166 =  65.06%  |  recomputed 108/166 =  65.06%  MATCH
+  ICEWS     fair    manuscript 156/236 =  66.10%  |  recomputed 156/236 =  66.10%  MATCH
+  ICEWS     common  manuscript 108/166 =  65.06%  |  recomputed 108/166 =  65.06%  MATCH
+  Phoenix   fair    manuscript 108/166 =  65.06%  |  recomputed 108/166 =  65.06%  MATCH
+  Phoenix   common  manuscript 108/166 =  65.06%  |  recomputed 108/166 =  65.06%  MATCH
+  Tsinghua  fair    manuscript  89/142 =  62.68%  |  recomputed  89/142 =  62.68%  MATCH
+  Tsinghua  common  manuscript  60/93  =  64.52%  |  recomputed  60/93  =  64.52%  MATCH
+  matched cells: 8/8
+
+=== Tsinghua tie sensitivity (the 89 vs 90 issue) ===
+  exact arithmetic: N=142 hits=89 ties=38
+  float (numpy mean) rule: hits=90 ; ties(delta==0)=30 -> reproduces the 90/142 float value
+  cells with exact delta==0 : 38 ; cells with float delta==0 : 30 ; disagreement: 8
+  cells where exact and float rules give a different hit/miss verdict: 1
+  the 8 cells that are exact ties but non-zero in binary float (+-1e-16):
+    country event_ym   impact  h0_value  base_t1  base_t2  base_t3 delta3_exact  delta_floatmean  tie   hit  hit_floatmean
+     France  2025-03 positive       5.4      5.4      5.4      5.4            0    -8.881784e-16 True False          False
+    Germany  2018-10 positive       6.9      6.9      6.9      6.9            0    -8.881784e-16 True False          False
+    Germany  2021-01 positive       6.6      6.6      6.6      6.6            0     8.881784e-16 True False           True
+      India  2019-08 negative       3.3      3.3      3.3      3.3            0     4.440892e-16 True False          False
+     Russia  2005-08 positive       7.9      7.9      7.9      7.9            0    -8.881784e-16 True False          False
+     Russia  2006-01 positive       7.9      7.9      7.9      7.9            0    -8.881784e-16 True False          False
+South Korea  2010-03 negative       6.1      6.1      6.1      6.1            0     8.881784e-16 True False          False
+    Vietnam  2019-07 negative       5.6      5.6      5.6      5.6            0     8.881784e-16 True False          False
+
+  => Table 1's 89/142 = exact-decimal arithmetic with an exact-zero tie scored as a miss.
+     A float-sum implementation returns 90/142; the difference is 8 cells whose delta is exactly 0
+     in exact arithmetic (e.g. 3*v0 == v1+v2+v3) but +-1e-16 in binary floating point.

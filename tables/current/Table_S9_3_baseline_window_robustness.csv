@@ -1,0 +1,6 @@
+Database,Hits,N,Rate_pct,Baseline_window,Note
+GDELT,202,278,72.7,t=-12..-7 (submitted text; robustness only),not used for Table 1; the code-consistent baseline is t=-3..-1
+ICEWS,168,236,71.2,t=-12..-7 (submitted text; robustness only),not used for Table 1; the code-consistent baseline is t=-3..-1
+Phoenix,102,166,61.4,t=-12..-7 (submitted text; robustness only),not used for Table 1; the code-consistent baseline is t=-3..-1
+Tsinghua,105,142,73.9,t=-12..-7 (submitted text; robustness only),not used for Table 1; the code-consistent baseline is t=-3..-1
+"# Notes: Robustness calibre for the hit-rate baseline: the submitted text described the baseline as the mean over t=-12..-7. Re-running that calibre gives these rates, under which the Tsinghua index moves from last to first. The main specification uses t=-3..-1, which reproduces the published rates and is consistent with the estimation code (Table S9-1R); this table is reported only to document the sensitivity of the ranking to the baseline window.",,,,,

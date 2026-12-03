@@ -1,0 +1,9 @@
+Specification,Term,VIF,N,N_countries,Within_FE_residualised
+3db_25c_total_cap201903,u_Agg_GDELT,1.05905411803488,4765,25,TRUE
+3db_25c_total_cap201903,u_Agg_ICEWS,1.06574614531294,4765,25,TRUE
+3db_25c_total_cap201903,u_Agg_Phoenix,1.01797557779327,4765,25,TRUE
+4db_11c_total_cap201903,u_Agg_GDELT,1.12140887295833,2235,11,TRUE
+4db_11c_total_cap201903,u_Agg_ICEWS,1.15275720778041,2235,11,TRUE
+4db_11c_total_cap201903,u_Agg_Phoenix,1.03493122424974,2235,11,TRUE
+4db_11c_total_cap201903,u_Agg_Tsinghua,1.06933551811331,2235,11,TRUE
+"# Notes: Values are reproduced from the preserved prep_panel_fair.rds preprocessing object after country/year-month fixed-effects residualisation. This route ranges from 1.02 to 1.15 (maximum 1.152757 for four-database ICEWS). An alternative monthly-CSV route reconstructs AR(1) shocks from source series and gives a maximum of 1.160351 for the same N=2,235 specification. The samples are identical; the small difference arises from shock reconstruction. Low VIFs do not establish causal identification or exclude every form of suppression.",,,,,

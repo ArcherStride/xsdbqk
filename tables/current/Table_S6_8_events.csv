@@ -1,0 +1,9 @@
+panel,term,beta,se,p,n,nonzero_obs_out_of_170,p_gdelt,p_icews,p_phoenix,direction_consistency
+A,has_negative,-0.190,0.070,0.015,170,,,,,13/14 countries lower in negative years
+B,state_head,0.157,0.058,0.016,,80,,,,
+B,gov_head,0.277,0.076,0.002,,38,,,,
+B,third_party,-0.208,0.127,0.120,,46,,,,
+C,score x has_any_event (E1a),,,,,,0.507,0.091,0.594,
+C,score x has_positive (E4a),,,,,,0.534,0.207,0.749,
+C,score x has_conflict (E4b),,,,,,0.584,0.872,0.882,
+"# Notes: All interaction terms non-significant (p > 0.05). E1b was not estimated because its designated gate, E1a, was not significant; this gate is not a prospective registration rule. E5 case enumeration is in Table S6-5.",,,,,,,,,,

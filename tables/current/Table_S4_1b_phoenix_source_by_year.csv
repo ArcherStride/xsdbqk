@@ -1,0 +1,38 @@
+year,source,events,share,note
+2002,NYT,203,0.0379,first study year
+2002,SWB,5147,0.9621,first study year
+2003,NYT,298,0.0884,full year (Jan-Dec)
+2003,SWB,3073,0.9116,full year (Jan-Dec)
+2004,NYT,284,0.0707,full year (Jan-Dec)
+2004,SWB,3732,0.9293,full year (Jan-Dec)
+2005,NYT,487,0.1030,full year (Jan-Dec)
+2005,SWB,4243,0.8970,full year (Jan-Dec)
+2006,NYT,419,0.0954,full year (Jan-Dec)
+2006,SWB,3973,0.9046,full year (Jan-Dec)
+2007,NYT,322,0.0881,full year (Jan-Dec)
+2007,SWB,3331,0.9119,full year (Jan-Dec)
+2008,NYT,396,0.1260,full year (Jan-Dec)
+2008,SWB,2748,0.8740,full year (Jan-Dec)
+2009,NYT,454,0.1233,full year (Jan-Dec)
+2009,SWB,3229,0.8767,full year (Jan-Dec)
+2010,NYT,524,0.1383,full year (Jan-Dec)
+2010,SWB,3265,0.8617,full year (Jan-Dec)
+2011,NYT,412,0.1187,full year (Jan-Dec)
+2011,SWB,3059,0.8813,full year (Jan-Dec)
+2012,NYT,658,0.1928,full year (Jan-Dec)
+2012,SWB,2754,0.8072,full year (Jan-Dec)
+2013,NYT,592,0.2158,full year (Jan-Dec)
+2013,SWB,2151,0.7842,full year (Jan-Dec)
+2014,NYT,713,0.2237,full year (Jan-Dec)
+2014,SWB,2474,0.7763,full year (Jan-Dec)
+2015,NYT,536,0.2004,full year (Jan-Dec)
+2015,SWB,2139,0.7996,full year (Jan-Dec)
+2016,NYT,584,0.2581,full year (Jan-Dec)
+2016,SWB,1679,0.7419,full year (Jan-Dec)
+2017,NYT,985,0.4525,full year (Jan-Dec)
+2017,SWB,1192,0.5475,full year (Jan-Dec)
+2018,NYT,1458,0.4451,last complete NYT year
+2018,SWB,1818,0.5549,full year (Jan-Dec)
+2019,NYT,0,0.0000,NYT component of v1.3.0 ends in 2018
+2019,SWB,224,1.0000,partial year (January-March only); SWB-only
+"# Notes: China-dyad Phoenix events by source and year, from the v1.3.0 extraction used to build the monthly index (98,911 events, 25 partners). Source labels follow the file's _dataset_source field (Phoenix_NYT, Phoenix_SWB); share is the within-year share of that year's China-dyad events and sums to 1 within each year. 2019 covers January-March only (224 events, all SWB) because the NYT component of version 1.3.0 ends in 2018: the Cline Center documents NYT coverage as 1945-2018 and SWB as 1979-2019. Only the NYT and SWB components are extracted; the release also contains WSJ (1945-2005) and FBIS (1995-2004) records, which are not used here. The 1979-2001 portion of the extraction (39,355 events) lies outside the analysis window. 2002-2019 totals 59,556 events, of which 50,231 are SWB; the SWB share falls from 96.2% in 2002 to 55.5% in 2018 and the 2019 wave is SWB-only.",,,,

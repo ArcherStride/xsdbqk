@@ -1,0 +1,1285 @@
+TY  - DATA
+AU  - Althaus, S.
+AU  - Bajjalieh, J.
+AU  - Carter, J. F.
+AU  - Peyton, B.
+AU  - Shalmon, D. A.
+PY  - 2020
+TI  - Cline Center Historical Phoenix Event Data
+PB  - University of Illinois Urbana-Champaign
+ET  - Version 1.3.0
+DO  - 10.13012/B2IDB-0647142_V3
+UR  - https://doi.org/10.13012/B2IDB-0647142_V3
+Y2  - 2026/11/18
+LB  - E0001
+N1  - Cline Center for Advanced Social Research; version DOI identifies v1.3.0.
+ER  - 
+
+TY  - JOUR
+AU  - Baumeister, R. F.
+AU  - Bratslavsky, E.
+AU  - Finkenauer, C.
+AU  - Vohs, K. D.
+PY  - 2001
+TI  - Bad is stronger than good
+JO  - Review of General Psychology
+JF  - Review of General Psychology
+VL  - 5
+IS  - 4
+SP  - 323
+EP  - 370
+DO  - 10.1037/1089-2680.5.4.323
+UR  - https://doi.org/10.1037/1089-2680.5.4.323
+LB  - E0002
+ER  - 
+
+TY  - CONF
+AU  - BBN Technologies
+PY  - 2015
+TI  - BBN ACCENT Event Coding Evaluation
+PB  - Harvard Dataverse
+DO  - 10.7910/DVN/28075/GBAGXI
+UR  - https://doi.org/10.7910/DVN/28075/GBAGXI
+Y2  - 2026/11/18
+LB  - E0003
+N1  - Technical report, updated 28 August 2015. Repository filename: BBN ACCENT Event Coding Evaluation.updated v01.pdf. DataCite lists the UMD/MITRE team as creator; this manuscript cites the report under its institutional author, BBN Technologies.
+ER  - 
+
+TY  - JOUR
+AU  - Benjamini, Y.
+AU  - Hochberg, Y.
+PY  - 1995
+TI  - Controlling the false discovery rate: A practical and powerful approach to multiple testing
+JO  - Journal of the Royal Statistical Society: Series B (Methodological)
+JF  - Journal of the Royal Statistical Society: Series B (Methodological)
+VL  - 57
+IS  - 1
+SP  - 289
+EP  - 300
+DO  - 10.1111/j.2517-6161.1995.tb02031.x
+UR  - https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+LB  - E0004
+N1  - Journal title follows the 1995 print publication; current registry title differs.
+ER  - 
+
+TY  - DATA
+AU  - Boschee, E.
+AU  - Lautenschlager, J.
+AU  - O'Brien, S.
+AU  - Shellman, S.
+AU  - Starz, J.
+AU  - Ward, M.
+PY  - 2015
+TI  - ICEWS Coded Event Data
+PB  - Harvard Dataverse
+ET  - Version 37.0 (released 1 May 2023)
+DO  - 10.7910/DVN/28075
+UR  - https://doi.org/10.7910/DVN/28075
+Y2  - 2026/11/18
+LB  - E0005
+N1  - Version 37; dataset publication year 2015. The earlier RIS V22 label was incorrect.
+ER  - 
+
+TY  - JOUR
+AU  - Copeland, D. C.
+PY  - 1996
+TI  - Economic interdependence and war: A theory of trade expectations
+JO  - International Security
+JF  - International Security
+VL  - 20
+IS  - 4
+SP  - 5
+EP  - 41
+DO  - 10.1162/isec.20.4.5
+UR  - https://doi.org/10.1162/isec.20.4.5
+LB  - E0006
+ER  - 
+
+TY  - JOUR
+AU  - Correia, S.
+AU  - Guimarães, P.
+AU  - Zylkin, T.
+PY  - 2020
+TI  - Fast Poisson estimation with high-dimensional fixed effects
+JO  - The Stata Journal
+JF  - The Stata Journal
+VL  - 20
+IS  - 1
+SP  - 95
+EP  - 115
+DO  - 10.1177/1536867X20909691
+UR  - https://doi.org/10.1177/1536867X20909691
+LB  - E0007
+ER  - 
+
+TY  - JOUR
+AU  - Davis, C. L.
+AU  - Meunier, S.
+PY  - 2011
+TI  - Business as usual? Economic responses to political tensions
+JO  - American Journal of Political Science
+JF  - American Journal of Political Science
+VL  - 55
+IS  - 3
+SP  - 628
+EP  - 646
+DO  - 10.1111/j.1540-5907.2010.00507.x
+UR  - https://doi.org/10.1111/j.1540-5907.2010.00507.x
+LB  - E0008
+ER  - 
+
+TY  - JOUR
+AU  - Du, Y.
+AU  - Ju, J.
+AU  - Ramirez, C. D.
+AU  - Yao, X.
+PY  - 2017
+TI  - Bilateral trade and shocks in political relations: Evidence from China and some of its major trading partners, 1990–2013
+JO  - Journal of International Economics
+JF  - Journal of International Economics
+VL  - 108
+SP  - 211
+EP  - 225
+DO  - 10.1016/j.jinteco.2017.07.002
+UR  - https://doi.org/10.1016/j.jinteco.2017.07.002
+LB  - E0009
+ER  - 
+
+TY  - JOUR
+AU  - Fearon, J. D.
+PY  - 1997
+TI  - Signaling foreign policy interests: Tying hands versus sinking costs
+JO  - Journal of Conflict Resolution
+JF  - Journal of Conflict Resolution
+VL  - 41
+IS  - 1
+SP  - 68
+EP  - 90
+DO  - 10.1177/0022002797041001004
+UR  - https://doi.org/10.1177/0022002797041001004
+LB  - E0010
+ER  - 
+
+TY  - CHAP
+AU  - Gerner, D. J.
+AU  - Schrodt, P. A.
+AU  - Yilmaz, Ö.
+PY  - 2009
+TI  - Conflict and Mediation Event Observations (CAMEO): An event data framework for a post-Cold War world
+JO  - International conflict mediation: New approaches and findings
+JF  - International conflict mediation: New approaches and findings
+A2  - Bercovitch, J.
+A2  - Gartner, S.
+SP  - 287
+EP  - 304
+CY  - London
+PB  - Routledge
+DO  - 10.4324/9780203885130.pt5
+UR  - https://doi.org/10.4324/9780203885130.pt5
+LB  - E0011
+N1  - Book chapter; print pages 287–304. Chapter DOI 10.4324/9780203885130.pt5; the book DOI is 10.4324/9780203885130.
+ER  - 
+
+TY  - JOUR
+AU  - Goldsmith, B. E.
+AU  - Horiuchi, Y.
+AU  - Matush, K.
+PY  - 2021
+TI  - Does public diplomacy sway foreign public opinion? Identifying the effect of high-level visits
+JO  - American Political Science Review
+JF  - American Political Science Review
+VL  - 115
+IS  - 4
+SP  - 1342
+EP  - 1357
+DO  - 10.1017/S0003055421000393
+UR  - https://doi.org/10.1017/S0003055421000393
+LB  - E0012
+ER  - 
+
+TY  - JOUR
+AU  - Goldstein, J. S.
+PY  - 1992
+TI  - A conflict-cooperation scale for WEIS events data
+JO  - Journal of Conflict Resolution
+JF  - Journal of Conflict Resolution
+VL  - 36
+IS  - 2
+SP  - 369
+EP  - 385
+DO  - 10.1177/0022002792036002007
+UR  - https://doi.org/10.1177/0022002792036002007
+LB  - E0013
+ER  - 
+
+TY  - JOUR
+AU  - Gowa, J.
+AU  - Mansfield, E. D.
+PY  - 1993
+TI  - Power politics and international trade
+JO  - American Political Science Review
+JF  - American Political Science Review
+VL  - 87
+IS  - 2
+SP  - 408
+EP  - 420
+DO  - 10.2307/2939050
+UR  - https://doi.org/10.2307/2939050
+LB  - E0014
+ER  - 
+
+TY  - JOUR
+AU  - Greco, S.
+AU  - Ishizaka, A.
+AU  - Tasiou, M.
+AU  - Torrisi, G.
+PY  - 2019
+TI  - On the methodological framework of composite indices: A review of the issues of weighting, aggregation, and robustness
+JO  - Social Indicators Research
+JF  - Social Indicators Research
+VL  - 141
+IS  - 1
+SP  - 61
+EP  - 94
+DO  - 10.1007/s11205-017-1832-9
+UR  - https://doi.org/10.1007/s11205-017-1832-9
+LB  - E0015
+ER  - 
+
+TY  - JOUR
+AU  - Grimmer, J.
+AU  - Stewart, B. M.
+PY  - 2013
+TI  - Text as data: The promise and pitfalls of automatic content analysis methods for political texts
+JO  - Political Analysis
+JF  - Political Analysis
+VL  - 21
+IS  - 3
+SP  - 267
+EP  - 297
+DO  - 10.1093/pan/mps028
+UR  - https://doi.org/10.1093/pan/mps028
+LB  - E0016
+ER  - 
+
+TY  - JOUR
+AU  - Hou, N.
+AU  - Chi, Z.
+PY  - 2022
+TI  - Sino-U.S. relations and the demand for military expenditure in the Indo-Pacific region
+JO  - Defence and Peace Economics
+JF  - Defence and Peace Economics
+VL  - 33
+IS  - 6
+SP  - 751
+EP  - 766
+DO  - 10.1080/10242694.2021.1904358
+UR  - https://doi.org/10.1080/10242694.2021.1904358
+LB  - E0017
+ER  - 
+
+TY  - BOOK
+AU  - Jervis, R.
+PY  - 1970
+TI  - The logic of images in international relations
+CY  - Princeton, NJ
+PB  - Princeton University Press
+UR  - https://books.google.com/books?vid=ISBN0691075328
+LB  - E0018
+N1  - First edition, 1970; Princeton, NJ; XI + 281 pages.
+ER  - 
+
+TY  - JOUR
+AU  - Jordà, Ò
+PY  - 2005
+TI  - Estimation and inference of impulse responses by local projections
+JO  - American Economic Review
+JF  - American Economic Review
+VL  - 95
+IS  - 1
+SP  - 161
+EP  - 182
+DO  - 10.1257/0002828053828518
+UR  - https://doi.org/10.1257/0002828053828518
+LB  - E0019
+ER  - 
+
+TY  - JOUR
+AU  - Jäger, K.
+PY  - 2016
+TI  - Not a new gold standard: Even big data cannot predict the future
+JO  - Critical Review
+JF  - Critical Review
+VL  - 28
+IS  - 3–4
+SP  - 335
+EP  - 355
+DO  - 10.1080/08913811.2016.1237704
+UR  - https://doi.org/10.1080/08913811.2016.1237704
+LB  - E0020
+ER  - 
+
+TY  - JOUR
+AU  - Katz, E.
+PY  - 1957
+TI  - The two-step flow of communication: An up-to-date report on an hypothesis
+JO  - Public Opinion Quarterly
+JF  - Public Opinion Quarterly
+VL  - 21
+IS  - 1
+SP  - 61
+EP  - 78
+DO  - 10.1086/266687
+UR  - https://doi.org/10.1086/266687
+LB  - E0021
+ER  - 
+
+TY  - JOUR
+AU  - Keshk, O. M. G.
+AU  - Pollins, B. M.
+AU  - Reuveny, R.
+PY  - 2004
+TI  - Trade still follows the flag: The primacy of politics in a simultaneous model of interdependence and armed conflict
+JO  - The Journal of Politics
+JF  - The Journal of Politics
+VL  - 66
+IS  - 4
+SP  - 1155
+EP  - 1179
+DO  - 10.1111/j.0022-3816.2004.00294.x
+UR  - https://doi.org/10.1111/j.0022-3816.2004.00294.x
+LB  - E0022
+ER  - 
+
+TY  - JOUR
+AU  - Khan, S. Y.
+AU  - Khederlarian, A.
+PY  - 2021
+TI  - How does trade respond to anticipated tariff changes? Evidence from NAFTA
+JO  - Journal of International Economics
+JF  - Journal of International Economics
+VL  - 133
+SP  - 103538
+DO  - 10.1016/j.jinteco.2021.103538
+UR  - https://doi.org/10.1016/j.jinteco.2021.103538
+LB  - E0023
+ER  - 
+
+TY  - JOUR
+AU  - Klugman, J.
+AU  - Rodríguez, F.
+AU  - Choi, H. J.
+PY  - 2011
+TI  - The HDI 2010: New controversies, old critiques
+JO  - The Journal of Economic Inequality
+JF  - The Journal of Economic Inequality
+VL  - 9
+IS  - 2
+SP  - 249
+EP  - 288
+DO  - 10.1007/s10888-011-9178-z
+UR  - https://doi.org/10.1007/s10888-011-9178-z
+LB  - E0024
+ER  - 
+
+TY  - JOUR
+AU  - Lake, D. A.
+PY  - 1996
+TI  - Anarchy, hierarchy, and the variety of international relations
+JO  - International Organization
+JF  - International Organization
+VL  - 50
+IS  - 1
+SP  - 1
+EP  - 33
+DO  - 10.1017/S002081830000165X
+UR  - https://doi.org/10.1017/S002081830000165X
+LB  - E0025
+ER  - 
+
+TY  - GEN
+AU  - Leetaru, K.
+AU  - Schrodt, P. A.
+PY  - 2013
+TI  - GDELT: Global data on events, location, and tone, 1979–2012
+CY  - San Francisco, CA
+UR  - https://data.gdeltproject.org/documentation/ISA.2013.GDELT.pdf
+Y2  - 2026/11/18
+LB  - E0026
+N1  - Paper presented at the International Studies Association Annual Convention, San Francisco, April 2013.
+ER  - 
+
+TY  - JOUR
+AU  - McCright, A. M.
+AU  - Dunlap, R. E.
+PY  - 2011
+TI  - The politicization of climate change and polarization in the American public’s views of global warming, 2001–2010
+JO  - The Sociological Quarterly
+JF  - The Sociological Quarterly
+VL  - 52
+IS  - 2
+SP  - 155
+EP  - 194
+DO  - 10.1111/j.1533-8525.2011.01198.x
+UR  - https://doi.org/10.1111/j.1533-8525.2011.01198.x
+LB  - E0027
+ER  - 
+
+TY  - DATA
+AU  - Kohno, M.
+PY  - 2021
+TI  - Survey on the Images of Foreign Countries and Current Topics (Harvard Dataverse Version)
+ET  - Version 1.0
+DO  - 10.7910/DVN/LTJEO9
+UR  - https://doi.org/10.7910/DVN/LTJEO9
+Y2  - 2026/11/18
+LB  - E0028
+N1  - SIFCCT; Harvard Dataverse version title.
+ER  - 
+
+TY  - JOUR
+AU  - Muhammad, M.
+AU  - Undzėnas, D.
+PY  - 2025
+TI  - Entangled fates—the rally effect around Europe due to Russia’s war of aggression against Ukraine
+JO  - Humanities and Social Sciences Communications
+JF  - Humanities and Social Sciences Communications
+VL  - 12
+IS  - 1
+DO  - 10.1057/s41599-025-05138-7
+UR  - https://doi.org/10.1057/s41599-025-05138-7
+LB  - E0029
+N1  - Article number: 915; not a conventional page range.
+ER  - 
+
+TY  - JOUR
+AU  - Nitsch, V.
+PY  - 2007
+TI  - State visits and international trade
+JO  - The World Economy
+JF  - The World Economy
+VL  - 30
+IS  - 12
+SP  - 1797
+EP  - 1816
+DO  - 10.1111/j.1467-9701.2007.01062.x
+UR  - https://doi.org/10.1111/j.1467-9701.2007.01062.x
+LB  - E0030
+ER  - 
+
+TY  - BOOK
+AU  - Nye, J. S.
+PY  - 2004
+TI  - Soft power: The means to success in world politics
+CY  - New York
+PB  - PublicAffairs
+UR  - https://www.publicaffairsbooks.com/titles/joseph-s-nye/soft-power/9781586483067/
+LB  - E0031
+N1  - Cited edition year: 2004; publisher location New York.
+ER  - 
+
+TY  - JOUR
+AU  - Pollins, B. M.
+PY  - 1989
+TI  - Conflict, cooperation, and commerce: The effect of international political interactions on bilateral trade flows
+JO  - American Journal of Political Science
+JF  - American Journal of Political Science
+VL  - 33
+IS  - 3
+SP  - 737
+EP  - 761
+DO  - 10.2307/2111070
+UR  - https://doi.org/10.2307/2111070
+LB  - E0032
+ER  - 
+
+TY  - JOUR
+AU  - Raleigh, C.
+AU  - Kishi, R.
+AU  - Linke, A.
+PY  - 2023
+TI  - Political instability patterns are obscured by conflict dataset scope conditions, sources, and coding choices
+JO  - Humanities and Social Sciences Communications
+JF  - Humanities and Social Sciences Communications
+VL  - 10
+IS  - 1
+DO  - 10.1057/s41599-023-01559-4
+UR  - https://doi.org/10.1057/s41599-023-01559-4
+LB  - E0033
+N1  - Article number: 74; not a conventional page range.
+ER  - 
+
+TY  - JOUR
+AU  - Rhee, K.
+AU  - Crabtree, C.
+AU  - Horiuchi, Y.
+PY  - 2024
+TI  - Perceived motives of public diplomacy influence foreign public opinion
+JO  - Political Behavior
+JF  - Political Behavior
+VL  - 46
+IS  - 1
+SP  - 683
+EP  - 703
+DO  - 10.1007/s11109-022-09849-4
+UR  - https://doi.org/10.1007/s11109-022-09849-4
+LB  - E0034
+ER  - 
+
+TY  - JOUR
+AU  - Santos Silva, J. M. C.
+AU  - Tenreyro, S.
+PY  - 2006
+TI  - The log of gravity
+JO  - The Review of Economics and Statistics
+JF  - The Review of Economics and Statistics
+VL  - 88
+IS  - 4
+SP  - 641
+EP  - 658
+DO  - 10.1162/rest.88.4.641
+UR  - https://doi.org/10.1162/rest.88.4.641
+LB  - E0035
+ER  - 
+
+TY  - JOUR
+AU  - Schneider, G.
+AU  - Troeger, V. E.
+PY  - 2006
+TI  - War and the world economy: Stock market reactions to international conflicts
+JO  - Journal of Conflict Resolution
+JF  - Journal of Conflict Resolution
+VL  - 50
+IS  - 5
+SP  - 623
+EP  - 645
+DO  - 10.1177/0022002706290430
+UR  - https://doi.org/10.1177/0022002706290430
+LB  - E0036
+ER  - 
+
+TY  - JOUR
+AU  - Shellman, S. M.
+PY  - 2004
+TI  - Time series intervals and statistical inference: The effects of temporal aggregation on event data analysis
+JO  - Political Analysis
+JF  - Political Analysis
+VL  - 12
+IS  - 1
+SP  - 97
+EP  - 104
+DO  - 10.1093/pan/mpg017
+UR  - https://doi.org/10.1093/pan/mpg017
+LB  - E0037
+ER  - 
+
+TY  - JOUR
+AU  - Spence, M.
+PY  - 1973
+TI  - Job market signaling
+JO  - The Quarterly Journal of Economics
+JF  - The Quarterly Journal of Economics
+VL  - 87
+IS  - 3
+SP  - 355
+EP  - 374
+DO  - 10.2307/1882010
+UR  - https://doi.org/10.2307/1882010
+LB  - E0038
+ER  - 
+
+TY  - JOUR
+AU  - Su, C. W.
+AU  - Song, Y.
+AU  - Tao, R.
+AU  - Hao, L. N.
+PY  - 2020
+TI  - Does political conflict affect bilateral trade or vice versa? Evidence from Sino-U.S. relations
+JO  - Economic Research-Ekonomska Istraživanja
+JF  - Economic Research-Ekonomska Istraživanja
+VL  - 33
+IS  - 1
+SP  - 3238
+EP  - 3257
+DO  - 10.1080/1331677X.2019.1694559
+UR  - https://doi.org/10.1080/1331677X.2019.1694559
+LB  - E0039
+ER  - 
+
+TY  - UNPB
+AU  - Ward, M. D.
+AU  - Beger, A.
+AU  - Cutler, J.
+AU  - Dickenson, M.
+AU  - Dorff, C.
+AU  - Radford, B.
+PY  - 2013
+TI  - Comparing GDELT and ICEWS event data
+CY  - Durham, NC
+PB  - Duke University
+UR  - https://www.benradford.com/publications/2013-10-15/gdelticews.html
+Y2  - 2026/11/18
+LB  - E0040
+N1  - Working paper dated 15 October 2013; research undertaken at mdwardlab.com, Duke University; no journal pagination or DOI.
+ER  - 
+
+TY  - JOUR
+AU  - Weidmann, N. B.
+PY  - 2015
+TI  - On the accuracy of media-based conflict event data
+JO  - Journal of Conflict Resolution
+JF  - Journal of Conflict Resolution
+VL  - 59
+IS  - 6
+SP  - 1129
+EP  - 1149
+DO  - 10.1177/0022002714530431
+UR  - https://doi.org/10.1177/0022002714530431
+LB  - E0041
+ER  - 
+
+TY  - JOUR
+AU  - Xia, J.
+AU  - Wang, X.
+AU  - Wang, H.
+AU  - Xu, H.
+PY  - 2025
+TI  - How political relations affect trade: Firm-level evidence from the Belt & Road
+JO  - Emerging Markets Finance and Trade
+JF  - Emerging Markets Finance and Trade
+VL  - 61
+IS  - 8
+SP  - 2247
+EP  - 2262
+DO  - 10.1080/1540496X.2024.2447466
+UR  - https://doi.org/10.1080/1540496X.2024.2447466
+LB  - E0042
+ER  - 
+
+TY  - JOUR
+AU  - Yan, X.
+AU  - Zhou, F.
+PY  - 2004
+TI  - Guojia shuangbian guanxi de dingliang hengliang [Quantitative measurement of bilateral relations]
+JO  - Zhongguo Shehui Kexue [Social Sciences in China]
+JF  - Zhongguo Shehui Kexue [Social Sciences in China]
+IS  - 6
+SP  - 90
+EP  - 103
+LB  - E0043
+N1  - Chinese-language article; issue 6, pages 90–103; full text identified through the Tsinghua Institute of International Relations.
+ER  - 
+
+TY  - JOUR
+AU  - Ye, L.
+AU  - Mao, Y.
+AU  - Li, B.
+PY  - 2026
+TI  - Chinese exports and attitudes towards China: An empirical analysis based on the GDELT news event database
+JO  - Economic and Political Studies
+JF  - Economic and Political Studies
+VL  - 14
+IS  - 3
+SP  - 294
+EP  - 314
+DO  - 10.1080/20954816.2026.2684039
+UR  - https://doi.org/10.1080/20954816.2026.2684039
+LB  - E0044
+ER  - 
+
+TY  - JOUR
+AU  - Bai, J.
+AU  - Perron, P.
+PY  - 1998
+TI  - Estimating and testing linear models with multiple structural changes
+JO  - Econometrica
+JF  - Econometrica
+VL  - 66
+IS  - 1
+SP  - 47
+EP  - 78
+DO  - 10.2307/2998540
+UR  - https://doi.org/10.2307/2998540
+LB  - E0045
+ER  - 
+
+TY  - JOUR
+AU  - Bai, J.
+AU  - Perron, P.
+PY  - 2003
+TI  - Computation and analysis of multiple structural change models
+JO  - Journal of Applied Econometrics
+JF  - Journal of Applied Econometrics
+VL  - 18
+IS  - 1
+SP  - 1
+EP  - 22
+DO  - 10.1002/jae.659
+UR  - https://doi.org/10.1002/jae.659
+LB  - E0046
+ER  - 
+
+TY  - JOUR
+AU  - Fuchs, A.
+AU  - Klann, N. H.
+PY  - 2013
+TI  - Paying a visit: The Dalai Lama effect on international trade
+JO  - Journal of International Economics
+JF  - Journal of International Economics
+VL  - 91
+IS  - 1
+SP  - 164
+EP  - 177
+DO  - 10.1016/j.jinteco.2013.04.007
+UR  - https://doi.org/10.1016/j.jinteco.2013.04.007
+LB  - E0047
+ER  - 
+
+TY  - JOUR
+AU  - Hammond, J.
+AU  - Weidmann, N. B.
+PY  - 2014
+TI  - Using machine-coded event data for the micro-level study of political violence
+JO  - Research & Politics
+JF  - Research & Politics
+VL  - 1
+IS  - 2
+DO  - 10.1177/2053168014539924
+UR  - https://doi.org/10.1177/2053168014539924
+LB  - E0048
+N1  - Article number: 2053168014539924; not a conventional page range.
+ER  - 
+
+TY  - JOUR
+AU  - Kohl, T.
+PY  - 2014
+TI  - Do we really know that trade agreements increase trade?
+JO  - Review of World Economics
+JF  - Review of World Economics
+VL  - 150
+IS  - 3
+SP  - 443
+EP  - 469
+DO  - 10.1007/s10290-014-0188-3
+UR  - https://doi.org/10.1007/s10290-014-0188-3
+LB  - E0049
+ER  - 
+
+TY  - JOUR
+AU  - Landis, J. R.
+AU  - Koch, G. G.
+PY  - 1977
+TI  - The measurement of observer agreement for categorical data
+JO  - Biometrics
+JF  - Biometrics
+VL  - 33
+IS  - 1
+SP  - 159
+EP  - 174
+DO  - 10.2307/2529310
+UR  - https://doi.org/10.2307/2529310
+LB  - E0050
+ER  - 
+
+TY  - JOUR
+AU  - Schrodt, P. A.
+PY  - 2012
+TI  - Precedents, progress, and prospects in political event data
+JO  - International Interactions
+JF  - International Interactions
+VL  - 38
+IS  - 4
+SP  - 546
+EP  - 569
+DO  - 10.1080/03050629.2012.697430
+UR  - https://doi.org/10.1080/03050629.2012.697430
+LB  - E0051
+ER  - 
+
+TY  - JOUR
+AU  - Öberg, M.
+AU  - Yilmaz, M. C.
+PY  - 2025
+TI  - Measurement issues in conflict event data: Addressing some misconceptions about what drives differences between human-coded event datasets
+JO  - Research & Politics
+JF  - Research & Politics
+VL  - 12
+IS  - 3
+SP  - 20531680251362440
+ET  - Article
+DO  - 10.1177/20531680251362440
+UR  - https://doi.org/10.1177/20531680251362440
+LB  - E0052
+N1  - Article number: 20531680251362440; not a conventional page range.
+ER  - 
+
+TY  - JOUR
+AU  - Gelman, A.
+AU  - Stern, H.
+PY  - 2006
+TI  - The difference between “significant” and “not significant” is not itself statistically significant
+JO  - The American Statistician
+JF  - The American Statistician
+VL  - 60
+IS  - 4
+SP  - 328
+EP  - 331
+DO  - 10.1198/000313006X152649
+UR  - https://doi.org/10.1198/000313006X152649
+LB  - E0053
+ER  - 
+
+TY  - JOUR
+AU  - Cameron, A. C.
+AU  - Gelbach, J. B.
+AU  - Miller, D. L.
+PY  - 2008
+TI  - Bootstrap-based improvements for inference with clustered errors
+JO  - The Review of Economics and Statistics
+JF  - The Review of Economics and Statistics
+VL  - 90
+IS  - 3
+SP  - 414
+EP  - 427
+DO  - 10.1162/rest.90.3.414
+UR  - https://doi.org/10.1162/rest.90.3.414
+LB  - E0054
+ER  - 
+
+TY  - JOUR
+AU  - Roodman, D.
+AU  - Nielsen, M. Ø
+AU  - MacKinnon, J. G.
+AU  - Webb, M. D.
+PY  - 2019
+TI  - Fast and wild: Bootstrap inference in Stata using boottest
+JO  - The Stata Journal
+JF  - The Stata Journal
+VL  - 19
+IS  - 1
+SP  - 4
+EP  - 60
+DO  - 10.1177/1536867X19830877
+UR  - https://doi.org/10.1177/1536867X19830877
+LB  - E0055
+ER  - 
+
+TY  - JOUR
+AU  - Adcock, R.
+AU  - Collier, D.
+PY  - 2001
+TI  - Measurement validity: A shared standard for qualitative and quantitative research
+JO  - American Political Science Review
+JF  - American Political Science Review
+VL  - 95
+IS  - 3
+SP  - 529
+EP  - 546
+DO  - 10.1017/S0003055401003100
+UR  - https://doi.org/10.1017/S0003055401003100
+LB  - E0056
+ER  - 
+
+TY  - JOUR
+AU  - Terechshenko, Z.
+PY  - 2020
+TI  - Hot under the collar: A latent measure of interstate hostility
+JO  - Journal of Peace Research
+JF  - Journal of Peace Research
+VL  - 57
+IS  - 6
+SP  - 764
+EP  - 776
+DO  - 10.1177/0022343320962546
+UR  - https://doi.org/10.1177/0022343320962546
+LB  - E0057
+ER  - 
+
+TY  - JOUR
+AU  - Bailey, M. A.
+AU  - Strezhnev, A.
+AU  - Voeten, E.
+PY  - 2017
+TI  - Estimating dynamic state preferences from United Nations voting data
+JO  - Journal of Conflict Resolution
+JF  - Journal of Conflict Resolution
+VL  - 61
+IS  - 2
+SP  - 430
+EP  - 456
+DO  - 10.1177/0022002715595700
+UR  - https://doi.org/10.1177/0022002715595700
+LB  - E0058
+ER  - 
+
+TY  - UNPB
+AU  - Halterman, A.
+AU  - Bagozzi, B. E.
+AU  - Beger, A.
+AU  - Schrodt, P. A.
+AU  - Scarborough, G. I.
+PY  - 2023
+TI  - PLOVER and POLECAT: A new political event ontology and dataset
+DO  - 10.31235/osf.io/rm5dw
+UR  - https://doi.org/10.31235/osf.io/rm5dw
+Y2  - 2026/11/18
+LB  - E0059
+N1  - Preprint posted on OSF Preprints, 3 April 2023.
+ER  - 
+
+TY  - DATA
+AU  - Scarborough, G. I.
+AU  - Bagozzi, B. E.
+AU  - Beger, A.
+AU  - Berrie, J.
+AU  - Halterman, A.
+AU  - Schrodt, P. A.
+AU  - Spivey, J.
+PY  - 2023
+TI  - POLECAT Weekly Data
+PB  - Harvard Dataverse
+ET  - Version 62.0
+DO  - 10.7910/DVN/AJGVIT
+UR  - https://doi.org/10.7910/DVN/AJGVIT
+Y2  - 2026/11/18
+LB  - E0060
+ER  - 
+
+TY  - JOUR
+AU  - Brandt, P. T.
+AU  - Sianan, M.
+PY  - 2025
+TI  - Measurement of event data from text
+JO  - Frontiers in Political Science
+JF  - Frontiers in Political Science
+VL  - 6
+DO  - 10.3389/fpos.2024.1453640
+UR  - https://doi.org/10.3389/fpos.2024.1453640
+LB  - E0061
+N1  - Article number: 1453640; not a conventional page range.
+ER  - 
+
+TY  - JOUR
+AU  - Lombard, M.
+AU  - Snyder-Duch, J.
+AU  - Bracken, C. C.
+PY  - 2002
+TI  - Content analysis in mass communication: Assessment and reporting of intercoder reliability
+JO  - Human Communication Research
+JF  - Human Communication Research
+VL  - 28
+IS  - 4
+SP  - 587
+EP  - 604
+DO  - 10.1111/j.1468-2958.2002.tb00826.x
+UR  - https://doi.org/10.1111/j.1468-2958.2002.tb00826.x
+LB  - E0062
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2005
+TI  - May 2005 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/may-2005-survey-data/
+Y2  - 2026/11/18
+LB  - E0063
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Spring-2005-Survey.zip; package ID: f7f7739f-fb9c-4d9d-b588-e1f8f13ad92d; resource ID: 7f9acf98-955b-4721-a80a-cbbd62ab003a; resource size: 877089 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.pk/api/3/action/resou
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2006
+TI  - Spring 2006 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2006-survey-data/
+Y2  - 2026/11/18
+LB  - E0064
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Global-Attitudes_Spring-2006-15-Country-Dataset.zip; package ID: 6e82bfc1-1583-4f25-83dc-40a9a2252e34; resource ID: 1f545fa2-a8cf-4533-9226-974c0deef06f; resource size: 2399935 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://open
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2008
+TI  - Spring 2008 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2008-survey-data/
+Y2  - 2026/11/18
+LB  - E0065
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Spring-2008-Survey-Data.zip; package ID: b7d67a03-87ca-404b-bb9d-831169cfabc7; resource ID: 9102e34e-da87-4ad4-acfc-7b3cbec3c4ef; resource size: 2445871 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.pk/api/3/action/res
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2009
+TI  - Spring 2009 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2009-survey-data/
+Y2  - 2026/11/18
+LB  - E0066
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Spring-2009-Survey-Data.zip; package ID: e9334a23-f07f-48bf-8c9a-04292a0f29ff; resource ID: 0eb56101-a8fd-4112-bea5-73bb52c01c45; resource size: 3347282 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.pk/api/3/action/res
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2010
+TI  - Spring 2010 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2010-survey-data/
+Y2  - 2026/11/18
+LB  - E0067
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Spring-2010-Survey.zip; package ID: f2675546-78a1-4ff9-a9c8-8775c54f3b0b; resource ID: 00003ffe-a2cd-4dbf-90fb-a33b8f32e9f3; resource size: 3799175 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.pk/api/3/action/reso
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2011
+TI  - Spring 2011 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2011-survey/
+Y2  - 2026/11/18
+LB  - E0068
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Global-Attitudes-Spring-2011-Survey-1.zip; package ID: b58fb2f9-9f76-4c89-9c28-ec4d75dd7f24; resource ID: 79cb0ae8-adba-47fd-b7d5-4af13f2c5f8e; resource size: 3535242 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.p
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2012
+TI  - Spring 2012 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2012-survey-data/
+Y2  - 2026/11/18
+LB  - E0069
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Global-Attitudes-Survey-Spring-2012.zip; package ID: 937fbd03-7346-4f02-9dd9-5e8420a5a38d; resource ID: 48975d8b-9c06-4e73-a9bd-863b5468b561; resource size: 3844195 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://opendata.com.pk/api/
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2013
+TI  - Spring 2013 Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2013-survey-data/
+Y2  - 2026/11/18
+LB  - E0070
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Research-Global-Attitudes-Project-Spring-2013-Dataset-for-Web.zip; package ID: 6b58dced-342b-4fd6-93d3-5549b5396fc6; resource ID: b511ff8b-5489-4a77-92c6-21758e2819a4; resource size: 5037202 bytes; resource state: active. Online resource metadata verified 18 November 2026
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2014
+TI  - Spring 2014 Global Attitudes Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/2014-spring-global-attitudes/
+Y2  - 2026/11/18
+LB  - E0071
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew.Research.Center.Spring.2014.Global.Attitudes.Dataset.for_.Web_.zip; package ID: 6d5bf26e-2b33-4c32-8ef8-3b18692398d6; resource ID: 8a84d43d-e4a8-4c91-9e72-840b9487959d; resource size: 7097192 bytes; resource state: active. Online resource metadata verified 18 November 202
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2016
+TI  - Spring 2016 Global Attitudes Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2016-survey-data/
+Y2  - 2026/11/18
+LB  - E0072
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Research-Center-Spring-2016-Global-Attitudes-Survey-WEB-FINAL.zip; package ID: d93a4f40-9e5d-4b45-8098-c7c25ce390a4; resource ID: 848edcfe-1745-4ea1-b58a-3dc1d30417d1; resource size: 8334004 bytes; resource state: active. Online resource metadata verified 18 November 2026
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2017
+TI  - Spring 2017 Global Attitudes Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2017-survey-data/
+Y2  - 2026/11/18
+LB  - E0073
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Research-Center-Spring-2017-Global-Attitudes-Survey_September-2018.zip; package ID: f1af3e4d-b4e2-4447-8650-0160f9e81772; resource ID: 2ceed9f4-c767-493f-9b6b-6adaad51228e; resource size: 9918716 bytes; resource state: active. Online resource metadata verified 18 November
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2018
+TI  - Spring 2018 Global Attitudes Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2018-survey-data/
+Y2  - 2026/11/18
+LB  - E0074
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Research-Center-Spring-2018-Global-Attitudes-Survey.zip; package ID: f36c22b4-a575-43f8-8888-dd698d2db4ba; resource ID: 81cd5f23-4bd4-4bad-9915-1c74deada830; resource size: 6269241 bytes; resource state: active. Online resource metadata verified 18 November 2026: https://
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2019
+TI  - Spring 2019 Global Attitudes Survey
+PB  - Pew Research Center
+UR  - https://www.pewresearch.org/dataset/spring-2019-survey-data/
+Y2  - 2026/11/18
+LB  - E0075
+N1  - Data set. Original survey producer: Pew Research Center. The analysis file was obtained from the Open Data Pakistan CKAN mirror maintained by Gallup Pakistan; this is not a Pew-hosted combined dataset. Mirror resource name: Pew-Research-Center-Global-Attitudes-Spring-2019-Survey-Data.zip; package ID: efe096d2-a9b5-4e79-87ea-beaaaae52c1a; resource ID: c05328fe-a762-4807-9a48-49966a52f1c7; resource size: 10258789 bytes; resource state: active. Online resource metadata verified 18 November 2026: ht
+ER  - 
+
+TY  - DATA
+AU  - Gallup
+TI  - Gallup World Affairs [Data set]
+PB  - Gallup
+UR  - https://news.gallup.com/
+Y2  - 2026/11/18
+LB  - E0076
+N1  - Year not stated by the source; access date supplied. Data-source record, not an additional bibliography citation unless cited in the text.
+ER  - 
+
+TY  - DATA
+AU  - International Monetary Fund
+TI  - Direction of Trade Statistics [Data set]
+PB  - International Monetary Fund
+UR  - https://data.imf.org/
+Y2  - 2026/11/18
+LB  - E0077
+N1  - Year not stated by the source; access date supplied. Data-source record, not an additional bibliography citation unless cited in the text.
+ER  - 
+
+TY  - DATA
+AU  - International Monetary Fund
+TI  - International Financial Statistics [Data set]
+PB  - International Monetary Fund
+UR  - https://data.imf.org/
+Y2  - 2026/11/18
+LB  - E0078
+N1  - Year not stated by the source; access date supplied. Data-source record, not an additional bibliography citation unless cited in the text.
+ER  - 
+
+TY  - DATA
+AU  - Bank for International Settlements
+TI  - BIS effective exchange rate indices [Data set]
+PB  - Bank for International Settlements
+UR  - https://www.bis.org/statistics/eer.htm
+Y2  - 2026/11/18
+LB  - E0079
+N1  - Year not stated by the source; access date supplied. Data-source record, not an additional bibliography citation unless cited in the text.
+ER  - 
+
+TY  - DATA
+AU  - World Trade Organization
+TI  - Regional Trade Agreements Database [Data set]
+PB  - World Trade Organization
+UR  - https://rtais.wto.org/
+Y2  - 2026/11/18
+LB  - E0080
+N1  - Year not stated by the source; access date supplied. Data-source record, not an additional bibliography citation unless cited in the text.
+ER  - 
+
+TY  - BOOK
+AU  - Yan, X.
+AU  - Zhou, F.
+AU  - Qi, H.
+AU  - Xu, J.
+AU  - Jiang, Z.
+AU  - Yan, L.
+PY  - 2010
+TI  - Zhongwai guanxi jianlan 1950–2005: Zhongguo yu daguo guanxi dingliang hengliang [China's foreign relations with major powers by the numbers (1950–2005)]
+CY  - Beijing
+PB  - Higher Education Press
+LB  - E0081
+N1  - Chinese-language book; six authors; 792 pages.
+ER  - 
+
+TY  - ELEC
+AU  - R Core Team
+PY  - 2026
+TI  - R: A language and environment for statistical computing
+CY  - Vienna, Austria
+PB  - R Foundation for Statistical Computing
+ET  - Version 4.6.1
+UR  - https://www.r-project.org/
+Y2  - 2026/11/18
+LB  - E0082
+N1  - Runtime used for this revision: R 4.6.1.
+ER  - 
+
+TY  - ELEC
+AU  - Python Software Foundation
+PY  - 2024
+TI  - Python Language Reference
+PB  - Python Software Foundation
+ET  - Version 3.12.8
+UR  - https://docs.python.org/3.12/
+Y2  - 2026/11/18
+LB  - E0083
+N1  - Runtime used for this revision: CPython 3.12.8, build date 3 December 2024.
+ER  - 
+
+TY  - JOUR
+AU  - Lakens, D.
+PY  - 2017
+TI  - Equivalence tests: A practical primer for t tests, correlations, and meta-analyses
+JO  - Social Psychological and Personality Science
+JF  - Social Psychological and Personality Science
+VL  - 8
+IS  - 4
+SP  - 355
+EP  - 362
+DO  - 10.1177/1948550617697177
+UR  - https://doi.org/10.1177/1948550617697177
+LB  - E0084
+ER  - 
+
+TY  - JOUR
+AU  - Schuirmann, D. J.
+PY  - 1987
+TI  - A comparison of the two one-sided tests procedure and the power approach for assessing the equivalence of average bioavailability
+JO  - Journal of Pharmacokinetics and Biopharmaceutics
+JF  - Journal of Pharmacokinetics and Biopharmaceutics
+VL  - 15
+IS  - 6
+SP  - 657
+EP  - 680
+DO  - 10.1007/BF01068419
+UR  - https://doi.org/10.1007/BF01068419
+LB  - E0085
+ER  - 
+
+TY  - JOUR
+AU  - MacKinnon, J. G.
+AU  - Nielsen, M. Ø.
+AU  - Webb, M. D.
+PY  - 2017
+TI  - Wild bootstrap inference for wildly different cluster sizes
+JO  - Journal of Applied Econometrics
+JF  - Journal of Applied Econometrics
+VL  - 32
+IS  - 2
+SP  - 233
+EP  - 254
+DO  - 10.1002/jae.2508
+UR  - https://doi.org/10.1002/jae.2508
+LB  - E0086
+ER  - 
+
+TY  - JOUR
+AU  - MacKinnon, J. G.
+AU  - Nielsen, M. Ø.
+AU  - Webb, M. D.
+PY  - 2023
+TI  - Cluster-robust inference: A guide to empirical practice
+JO  - Journal of Econometrics
+JF  - Journal of Econometrics
+VL  - 232
+IS  - 2
+SP  - 272
+EP  - 299
+DO  - 10.1016/j.jeconom.2022.04.001
+UR  - https://doi.org/10.1016/j.jeconom.2022.04.001
+LB  - E0087
+ER  - 
+
+TY  - DATA
+AU  - Pew Research Center
+PY  - 2005-2019
+TI  - Spring Global Attitudes Survey
+PB  - Pew Research Center
+ET  - 13 waves
+UR  - https://www.pewresearch.org/global/datasets/
+Y2  - 2026/12/08
+LB  - E0088
+ER  - 

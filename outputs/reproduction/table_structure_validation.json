@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "table_csvs_parsed": 64,
+  "S15b_current_rows": 44,
+  "S15_models": 8,
+  "S23_models": 11,
+  "S8_variants": 10,
+  "LP_cells": 210,
+  "Tsinghua_single_WCB_p": 0.07,
+  "lead_joint": "F(3,24)=2.3649, p=0.0962"
+}

@@ -1,0 +1,64 @@
+{
+  "coder_id": 1,
+  "interface_language": "zh-CN",
+  "tool_version": "1.1.0",
+  "completed_events": 100,
+  "coding_status": "complete",
+  "original_labels_retained": true,
+  "inclusion": {
+    "n": 100,
+    "agreements": 99,
+    "percent_agreement": 0.99,
+    "cohen_kappa": 0.0,
+    "pabak": 0.98
+  },
+  "valence": {
+    "n": 100,
+    "agreements": 81,
+    "percent_agreement": 0.81,
+    "cohen_kappa": 0.7165448306728331,
+    "pabak": 0.7466666666666667
+  },
+  "hitrate_sensitivity": [
+    [
+      "GDELT",
+      50,
+      31,
+      30,
+      3,
+      "0.6200",
+      "0.6000",
+      "Events with positive/negative labels under both codings and second-coder inclusion; original benchmark retained."
+    ],
+    [
+      "ICEWS",
+      50,
+      29,
+      28,
+      3,
+      "0.5800",
+      "0.5600",
+      "Events with positive/negative labels under both codings and second-coder inclusion; original benchmark retained."
+    ],
+    [
+      "Phoenix",
+      50,
+      22,
+      23,
+      3,
+      "0.4400",
+      "0.4600",
+      "Events with positive/negative labels under both codings and second-coder inclusion; original benchmark retained."
+    ],
+    [
+      "Tsinghua",
+      50,
+      18,
+      20,
+      2,
+      "0.3600",
+      "0.4000",
+      "Events with positive/negative labels under both codings and second-coder inclusion; original benchmark retained."
+    ]
+  ]
+}

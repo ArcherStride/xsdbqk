@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the manuscript and the archived data/code release. Code is MIT-licensed; author-created data, tables and figures are CC BY 4.0. Cite version 2.0-r3 as 10.5281/zenodo.24979090; the concept DOI is 10.5281/zenodo.24442918."
+type: software
+title: "Event-Database Choice and the Inferential Scope of China Trade and Public Opinion Results: A Three-Layer Audit of Window, Construction and Transformation"
+version: "2.0-r3"
+license: MIT
+license-url: "https://opensource.org/license/mit"
+repository-code: "https://github.com/KelaoHu/Eventdb-Validity-Audit"
+doi: "10.5281/zenodo.24979090"
+date-released: 2026-12-08
+# The version DOI and release date are those of the Zenodo record published
+# on 8 December 2026; the first-round DOI remains frozen.
+authors:
+  - family-names: Hu
+    given-names: Kelao
+    affiliation: "University of Nottingham Ningbo China"
+  - family-names: Wang
+    given-names: Zihan
+    affiliation: "Macau University of Science and Technology"
+keywords:
+  - event data
+  - measurement validity
+  - China
+  - trade
+  - public opinion
+  - GDELT
+  - ICEWS
+  - Phoenix
+  - Tsinghua index
+  - replication package
+abstract: >-
+  Data, code, tables and figures for Manuscript 1965531 (Frontiers in Political
+  Science, Political Science Methodologies), version 2.0-r3. The repository holds
+  70 numerical tables plus TABLE_INDEX.csv, six main figures in PDF/PNG/TIFF, the
+  712-event criterion ledger, derived analysis inputs, the R/Python code for the
+  M5 two-way score wild cluster bootstrap, the S8-3 clustered standard errors, the
+  S24 MDD/TOST contrasts and the M6c Pew-weighted opinion path, an 88-record
+  EndNote RIS with its field map, and short documentation. Version 2.0-r3 is a
+  text-consistency revision: no model was re-estimated, no data were changed and no
+  figure was redrawn. Code is MIT-licensed; author-created data, tables and figures
+  are CC BY 4.0; third-party source materials keep their producers' terms and are
+  not relicensed here. Version 2.0-r3 was published on Zenodo on 8 December
+  2026 as 10.5281/zenodo.24979090 under concept DOI 10.5281/zenodo.24442918;
+  the first-round DOI 10.5281/zenodo.24442919 remains frozen.

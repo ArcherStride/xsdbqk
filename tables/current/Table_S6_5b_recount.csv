@@ -1,0 +1,8 @@
+row_type,rule,unit,description,n_events,n_units,n_negative_or_expected,n_decline,share_decline,note
+summary,S1,event,All events enumerated in Table S6-5,31.0,31.0,31.0,22.0,0.7097,"31 events; 24 with impact=negative, 7 positive"
+summary,S2,event,impact == negative (24 events),24.0,24.0,24.0,18.0,0.75,18/24 = 75.0%
+summary,S3,event (19-event subset),"five negative groups of the case-enumeration script (19 events; legacy grouping,  no longer used)",19.0,19.0,19.0,15.0,0.7895,15/19 = 78.9% (legacy grouping; five cases have a previous wave 2-4 years earlier)
+summary,S4,country-year,"impact == negative, deduplicated to country-year",24.0,18.0,18.0,12.0,0.6667,12/18 = 66.7%
+summary,S5,country-year,"text 19-event subset, deduplicated to country-year",19.0,14.0,14.0,10.0,0.7143,10/14 = 71.4%
+summary,S6,event,impact == negative and prev_gap_years == 1 (strictly adjacent waves),19.0,19.0,19.0,14.0,0.7368,14/19 = 73.7%
+# Notes: For the December 2018 Meng Wanzhou arrest the benchmark contains a Canada row and a United States row (dyadic coding); the two dyadic records remain separate country-year units because their polling outcomes are country-specific. The recount uses cy_id and the recorded direction field; a small raw signed difference can be classified as no_change and must not be conflated with that classification.,,,,,,,,,

@@ -1,0 +1,13 @@
+Group,Estimate,Value,p or interval,Source in S3/S12
+Bai-Perron breakpoint,Australia break date,2017-12,segment mean 1.259 to 0.045; AR(1) 0.25 to 0.60,S3 text
+Bai-Perron breakpoint,Philippines break dates,2010-05; 2016-05; 2023-07,,S3 text
+Leadership turnover,Correlation with GDELT rolling volatility,-0.128,p = 0.543,S3 text
+Sanctions/technology controls,Baseline import coefficient (both event types),insignificant,p > 0.9,S3 text; S12
+Sanctions/technology controls,Import change with pandemic period and controls,+26.2% / +26.8%,placebo p = 0.004,S3 text; S12
+Sanctions/technology controls,Events with import rise at t = +2,16/22 (72.7%),binomial p = 0.052; median +5.8%,S3 text; S12
+Alliance transmission,Interaction term (ally x shock),-0.451,p = 0.005; 500 permutations p = 0.042,S3 text
+Alliance transmission,Ally coefficient at h = 1,-0.460,GDELT specification; not significant in ICEWS,S3 text
+Third-party spillovers,Permutation test,p = 0.55 (GDELT) / 0.37 (ICEWS),"1,000 permutations",S3 text
+Trust asymmetry,"Negative / positive point estimates, GDELT",-0.428 / +0.260,symmetry p = 0.20,S3 text
+Trust asymmetry,"Negative / positive point estimates, ICEWS",-0.812 / +0.309,symmetry p = 0.025,S3 text
+FTA benchmark,"FTA-in-effect coefficient, total trade",-0.1030,p = 0.181; pre-effect negative (pre-trend),S3 text; S10

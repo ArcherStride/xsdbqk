@@ -1,0 +1,66 @@
+Specification,Database,Flow,Window,Coefficient,Std. error,P-value,Observations,Countries,Sample period
+GDELT / aggregated shock,GDELT,Trade_Exports,"Common window (<=2019-03), full-period shock",-2e-04,0.0033,0.962,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Exports,"Common window (<=2019-03), full-period shock",-7e-04,0.0033,0.8327,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",0,0.0038,0.999,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",-4e-04,0.0036,0.9211,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Exports,Fair coverage (own true coverage),0.0133,0.0049,0.0071,6685,25,2002-01-01 to 2025-10-01
+GDELT / directional shock,GDELT,Trade_Exports,Fair coverage (own true coverage),0.0103,0.0051,0.0434,6685,25,2002-01-01 to 2025-10-01
+GDELT / aggregated shock,GDELT,Trade_Imports,"Common window (<=2019-03), full-period shock",0.013,0.0049,0.0082,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0161,0.004,1e-04,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0118,0.0059,0.0443,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0137,0.005,0.006,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Imports,Fair coverage (own true coverage),0.0157,0.0088,0.0736,6685,25,2002-01-01 to 2025-10-01
+GDELT / directional shock,GDELT,Trade_Imports,Fair coverage (own true coverage),0.0178,0.0082,0.0302,6685,25,2002-01-01 to 2025-10-01
+GDELT / aggregated shock,GDELT,Trade_Total,"Common window (<=2019-03), full-period shock",0.0049,0.0033,0.1427,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Total,"Common window (<=2019-03), full-period shock",0.0049,0.0033,0.1427,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",0.0041,0.0038,0.275,4782,25,2002-01-01 to 2019-03-01
+GDELT / directional shock,GDELT,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",0.0041,0.0038,0.275,4782,25,2002-01-01 to 2019-03-01
+GDELT / aggregated shock,GDELT,Trade_Total,Fair coverage (own true coverage),0.0127,0.0057,0.0262,6685,25,2002-01-01 to 2025-10-01
+GDELT / directional shock,GDELT,Trade_Total,Fair coverage (own true coverage),0.0127,0.0057,0.0262,6685,25,2002-01-01 to 2025-10-01
+ICEWS / aggregated shock,ICEWS,Trade_Exports,"Common window (<=2019-03), full-period shock",-0.0018,0.0031,0.5514,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Exports,"Common window (<=2019-03), full-period shock",-0.004,0.0028,0.1573,4772,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",-0.0035,0.003,0.2553,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",-0.0045,0.0026,0.0867,4772,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Exports,Fair coverage (own true coverage),0.0067,0.0048,0.164,6005,25,2002-01-01 to 2023-04-01
+ICEWS / directional shock,ICEWS,Trade_Exports,Fair coverage (own true coverage),0.0064,0.0054,0.2406,5997,25,2002-01-01 to 2023-04-01
+ICEWS / aggregated shock,ICEWS,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0065,0.0047,0.1681,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0074,0.0038,0.0502,4778,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0038,0.0039,0.3253,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0063,0.0032,0.0516,4778,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Imports,Fair coverage (own true coverage),-5e-04,0.0059,0.9382,6005,25,2002-01-01 to 2023-04-01
+ICEWS / directional shock,ICEWS,Trade_Imports,Fair coverage (own true coverage),0.0019,0.0058,0.7418,6003,25,2002-01-01 to 2023-04-01
+ICEWS / aggregated shock,ICEWS,Trade_Total,"Common window (<=2019-03), full-period shock",0.0015,0.0031,0.6272,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Total,"Common window (<=2019-03), full-period shock",0.0015,0.0031,0.6272,4780,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",-3e-04,0.0026,0.9133,4780,25,2002-01-01 to 2019-03-01
+ICEWS / directional shock,ICEWS,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",-3e-04,0.0026,0.9133,4780,25,2002-01-01 to 2019-03-01
+ICEWS / aggregated shock,ICEWS,Trade_Total,Fair coverage (own true coverage),0.0024,0.0047,0.6079,6005,25,2002-01-01 to 2023-04-01
+ICEWS / directional shock,ICEWS,Trade_Total,Fair coverage (own true coverage),0.0024,0.0047,0.6079,6005,25,2002-01-01 to 2023-04-01
+Phoenix / aggregated shock,Phoenix,Trade_Exports,"Common window (<=2019-03), full-period shock",-0.0045,0.0025,0.0716,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Exports,"Common window (<=2019-03), full-period shock",-9e-04,0.0032,0.7833,4765,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",-0.0045,0.0025,0.0716,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",-9e-04,0.0032,0.7833,4765,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Exports,Fair coverage (own true coverage),-0.0045,0.0025,0.0716,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Exports,Fair coverage (own true coverage),-9e-04,0.0032,0.7833,4765,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0054,0.0035,0.1249,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0023,0.0033,0.4712,4723,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0054,0.0035,0.1249,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0023,0.0033,0.4712,4723,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Imports,Fair coverage (own true coverage),0.0054,0.0035,0.1249,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Imports,Fair coverage (own true coverage),0.0023,0.0033,0.4712,4723,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Total,"Common window (<=2019-03), full-period shock",-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Total,"Common window (<=2019-03), full-period shock",-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Phoenix / aggregated shock,Phoenix,Trade_Total,Fair coverage (own true coverage),-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Phoenix / directional shock,Phoenix,Trade_Total,Fair coverage (own true coverage),-6e-04,0.0021,0.7935,4767,25,2002-01-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Exports,"Common window (<=2019-03), full-period shock",0.0018,0.005,0.7137,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Exports,"Common window (<=2019-03), shock re-standardised in window",0.0012,0.0048,0.797,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Exports,Fair coverage (own true coverage),-0.0092,0.0047,0.0488,3066,11,2002-02-01 to 2025-08-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Imports,"Common window (<=2019-03), full-period shock",0.0093,0.0093,0.315,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Imports,"Common window (<=2019-03), shock re-standardised in window",0.0069,0.0077,0.371,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Imports,Fair coverage (own true coverage),-0.0022,0.0081,0.789,3066,11,2002-02-01 to 2025-08-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Total,"Common window (<=2019-03), full-period shock",0.0062,0.0065,0.3361,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Total,"Common window (<=2019-03), shock re-standardised in window",0.0049,0.0058,0.4062,2236,11,2002-02-01 to 2019-03-01
+Tsinghua / aggregated shock,Tsinghua,Trade_Total,Fair coverage (own true coverage),-0.005,0.0053,0.3457,3066,11,2002-02-01 to 2025-08-01
+Common window; level-z shock without AR(1) residualisation; sensitivity only,GDELT,Trade_Total,2002-01 to 2019-03,0.0117,0.0059,0.0495,4782,25,2002-01 to 2019-03
+"# Notes: 'Full coverage (own)' is each database's own coverage; 'common window, full-period shock' standardises the shock over the full period and then subsets the sample (the construction behind the submitted Truncate 2019-03 row); 'common window, shock re-standardised in window' recomputes the z-score/AR(1) shock inside the window (clean calibre). The two common-window constructions are both reported because they differ in shock standardisation; for the ICEWS directional import coefficient they give 0.0074 (p=0.0502) under the full-period-shock construction and 0.0063 (p=0.0516) under re-standardisation in the window, i.e., both are marginally insignificant at the 5% level. PPML with country and year-month fixed effects, country-clustered standard errors; h=0. The GDELT total-trade level-z sensitivity is 0.0117 (SE 0.0059, p=0.0495, n=4,782), so window and shock construction are not treated as interchangeable. It is a sensitivity row, not the primary AR(1)-residual specification.",,,,,,,,,

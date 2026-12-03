@@ -1,0 +1,3 @@
+Specification,GDELT_beta,GDELT_p,ICEWS_beta,ICEWS_p,Phoenix_beta,Phoenix_p,R2,N
+3-database,0.111,0.204,0.077,0.256,0.090,0.002,0.153,170
+"# Notes: Tsinghua covers only 10 countries in this opinion sample; small-cluster inference is labelled exploratory, but no universal 20-cluster threshold is imposed. Phoenix 2019 annual mean uses only 3 months (data truncated at 2019-03).",,,,,,,,

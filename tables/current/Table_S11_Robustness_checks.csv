@@ -1,0 +1,21 @@
+Specification,Coefficient,Std. error,P-value,Observations,Countries,Sample period,Note
+Baseline (h=0),0.0127,0.0057,0.0262,6685,25,2002-01-01 to 2025-10-01,headline; full period
+Baseline (h=1),0.0124,0.0052,0.0177,6660,25,2002-02-01 to 2025-10-01,headline; full period
+Baseline (h=3),0.0097,0.0055,0.0808,6610,25,2002-04-01 to 2025-10-01,headline; full period
+Baseline (h=6),0.0123,0.0054,0.0216,6535,25,2002-07-01 to 2025-10-01,headline; full period
+Frequency scan k=1,0.0127,0.0057,0.0262,6685,25,2002-01-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=2,0.0141,0.006,0.0199,6660,25,2002-02-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=3,0.0132,0.0057,0.0198,6635,25,2002-03-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=4,0.0119,0.0055,0.0288,6610,25,2002-04-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=6,0.0107,0.0049,0.0273,6560,25,2002-06-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=12,0.0085,0.0038,0.0253,6410,25,2002-12-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Frequency scan k=24,0.0053,0.0026,0.045,6110,25,2003-12-01 to 2025-10-01,rolling sum of AR(1) shock; partial window at series start
+Forward h=-3,0.0132,0.006,0.0269,6610,25,2002-01-01 to 2025-07-01,"lead shock; nominal individual p reported in this row; joint F(3,24)=2.3649, p=0.0962 across h=-3,-2,-1; no joint rejection at 5%"
+Forward h=-2,0.014,0.0062,0.023,6635,25,2002-01-01 to 2025-08-01,"lead shock; nominal individual p reported in this row; joint F(3,24)=2.3649, p=0.0962 across h=-3,-2,-1; no joint rejection at 5%"
+Forward h=-1,0.0119,0.0058,0.0408,6660,25,2002-01-01 to 2025-09-01,"lead shock; nominal individual p reported in this row; joint F(3,24)=2.3649, p=0.0962 across h=-3,-2,-1; no joint rejection at 5%"
+Exclude US (h=0),0.0115,0.0056,0.0382,6399,24,2002-01-01 to 2025-10-01,"n = 6,685 - 286 = 6,399; exclusion applied in the current panel"
+Exclude COVID (h=0),0.0111,0.005,0.0274,5785,25,2002-01-01 to 2025-10-01,drops 2020-01 to 2022-12
+Exclude Iran (h=0),0.0144,0.0055,0.0096,6591,24,2002-01-01 to 2025-10-01,"panel ISO for Iran is IR, not IRN; n = 6,685 - 94 = 6,591; exclusion applied in the current panel"
+Truncate 2019-03 (h=0),0.0049,0.0033,0.1427,4782,25,2002-01-01 to 2019-03-01,"n=4,782 = panel rows <=2019-03; full-period z/AR(1) then subset. Audit CSV 4,765 = 3-db horse-race complete-case (requires ICEWS+Phoenix shocks), a different estimand"
+Trim 1% trade outliers (h=0),0.0119,0.0053,0.0252,6551,25,2002-01-01 to 2025-10-01,1st-99th percentile of Trade_Total
+"# Notes: Each row reports the coefficient, standard error, p-value, observations and number of countries. For the Exclude Iran row, the panel identifies Iran as ISO 'IR'; the current estimate is 0.0144 (0.0055), p=0.0096, n=6,591, 24 countries. The baseline shock is itself the AR(1) residual, so a separate 'AR(1) residual (h=0)' row would duplicate the baseline specification and is not reported. Truncate 2019-03 uses the full-period shock construction; the common-window estimates with the shock re-standardised in the window are in Table S13-1. Stars are not shown; p-values are reported directly (the star scale used elsewhere in the SI is *** p < 0.001, ** p < 0.01, * p < 0.05).",,,,,,,

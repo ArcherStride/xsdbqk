@@ -1,0 +1,20 @@
+sample,trade,variable,estimate,se,p,n,n_country,sig
+full sample (2002-2025),Trade_Total,V_RemoteTalk,-0.131342346591487,0.0367131556152567,0.000346858913726633,6685,25,***
+full sample (2002-2025),Trade_Total,V_China_Outbound,0.0357786761441353,0.0152582176039544,0.0190332482885694,6685,25,*
+full sample (2002-2025),Trade_Total,V_Partner_Inbound,0.0235743077320558,0.0176434656173313,0.181500413967656,6685,25,
+full sample (2002-2025),Trade_Exports,V_RemoteTalk,-0.1807497216656,0.0509557862529464,0.000389367558026632,6685,25,***
+full sample (2002-2025),Trade_Exports,V_China_Outbound,0.0206798616880132,0.0192367721371075,0.282367009868124,6685,25,
+full sample (2002-2025),Trade_Exports,V_Partner_Inbound,0.0177739520881453,0.0195619480228847,0.363562221265637,6685,25,
+full sample (2002-2025),Trade_Imports,V_RemoteTalk,-0.0849965280492045,0.0308116736766881,0.00580527404605972,6685,25,**
+full sample (2002-2025),Trade_Imports,V_China_Outbound,0.058353973898155,0.0181270252728457,0.00128562293137157,6685,25,**
+full sample (2002-2025),Trade_Imports,V_Partner_Inbound,0.0296884330982702,0.0205088362115332,0.147731109760423,6685,25,
+exclude 2025 (2002-2024-12),Trade_Total,V_RemoteTalk,-0.0237193541745363,0.0262150519051433,0.36557185273014,6475,25,
+exclude 2025 (2002-2024-12),Trade_Total,V_China_Outbound,0.0267159259035431,0.0111364175349048,0.0164412845015367,6475,25,*
+exclude 2025 (2002-2024-12),Trade_Total,V_Partner_Inbound,0.0209276719658644,0.0163669136625206,0.201017798367547,6475,25,
+exclude 2025 (2002-2024-12),Trade_Exports,V_RemoteTalk,-0.025124279472949,0.0353159024473527,0.476826812964468,6475,25,
+exclude 2025 (2002-2024-12),Trade_Exports,V_China_Outbound,0.0143025961811669,0.01573316193886,0.363311477595458,6475,25,
+exclude 2025 (2002-2024-12),Trade_Exports,V_Partner_Inbound,0.012604503548801,0.0171451908175429,0.46224045595627,6475,25,
+exclude 2025 (2002-2024-12),Trade_Imports,V_RemoteTalk,-0.0237629936450938,0.0294924696295397,0.420398037396109,6475,25,
+exclude 2025 (2002-2024-12),Trade_Imports,V_China_Outbound,0.0495500724926307,0.0165198046110504,0.00270481241043109,6475,25,**
+exclude 2025 (2002-2024-12),Trade_Imports,V_Partner_Inbound,0.0320740464273562,0.0218762527882337,0.142605205491881,6475,25,
+"# Notes: All 18 remote-talk events in the criterion benchmark occur after September 2020 (2020: 2; 2021: 7; 2022: 1; 2024: 1; 2025: 7); the seven 2025 events (four Xi-Trump calls during the tariff escalation, plus one event each involving Canada, South Korea and Vietnam) account for 39% of the 18 remote-talk events (7 of 18), not of the full estimation sample. Excluding 2025 shrinks the remote-talk coefficient from -0.131/-0.181/-0.085 (total trade/exports/imports, all p<0.01) to -0.024/-0.025/-0.024 (all p>0.36): the negative association is carried by the 2025 events, not by remote talks as a signal form. Model: PPML with country and year-month fixed effects, country-clustered standard errors; full sample N=6,685, excluding 2025 N=6,475. Stars: *** p < 0.001, ** p < 0.01, * p < 0.05. Excluding 2025 also removes the 2025 tariff-war trade shock, so the before/after comparison is not a same-specification net decomposition of the remote-talk association.",,,,,,,,
